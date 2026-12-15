@@ -1,0 +1,11 @@
+{
+  "independent_endpoint_values": 312,
+  "previous_program_endpoints": 64,
+  "raw_row_streams": {
+    "natural": "2d84fbcb8fe7d04ba7c9b9026efdec5531f37a78d3918a258ed4395bcc426441",
+    "reweighted": "01712478e435d81bbf1a9d091e2db93e187e31d48f33a3aa5edb1c517cace8ab"
+  },
+  "independent_new_seeds": 4096,
+  "summary_sha256": "31f946d39de6ea3436476cc8c46bfb69392289d4b52b8a5e0c09442cb6947cbc",
+  "policy_method_trajectories": 49152
+}

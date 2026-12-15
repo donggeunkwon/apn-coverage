@@ -1,0 +1,7 @@
+law,p,rule,streams,declare,correct,false,median_declaration_draw,g_first,exact_check_streams
+L2,128/256,all_classes,20000,1.0,1.0,0.0,688,0.50415,200
+L2,128/256,first_class_only,20000,0.0,0.0,0.0,,0.50415,200
+L16,16/256,all_classes,20000,1.0,1.0,0.0,704,0.06375,200
+L16,16/256,first_class_only,20000,0.0,0.0,0.0,,0.06375,200
+L256,1/256,all_classes,20000,1.0,1.0,0.0,1152,0.0031,200
+L256,1/256,first_class_only,20000,0.98445,0.98445,0.0,2672,0.0031,200

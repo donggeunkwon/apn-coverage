@@ -1,0 +1,10 @@
+item,value
+"S and M ledgers identical draw by draw (action, score, anchor, ref id, key, comparisons, outcomes, compared)","32 of 32 (stream, condition) pairs"
+ledger scores equal the all_classes control on every ledger draw,64 of 64 campaigns
+all 8 endpoints of a stream (2 conditions x 2 policies x 2 budgets) at the all_classes control's crossing draw,16 of 16 streams
+capital sum at the first crossing (exact; 600 = 10^2.778),10^2.779 to 10^2.826
+capital sum at the inspection 16 draws before the crossing,10^2.729 to 10^2.775
+draw of the first class-13 table (1.376%) in the 16 streams,"3 to 260, median 79.5"
+"fresh/M 45 s declarations made while class 2 (2/1,453 = 0.1376%) was unseen",4 of 16; class 10 unseen: 0
+M 45 s: zero scores from exact byte repeats among draws of an already drawn class,gen 6992 of 20372 (34.32%); fresh 0 of 20372
+"pre-freeze expectation (all_classes, 20,000 simulated streams) vs observed fresh/M 45 s",declaration draw p10/median/p90 752/1232/1456 expected vs observed min/median/max 752/1240.0/1648; correct with class 2 unseen 24.6% expected vs 4/16 observed

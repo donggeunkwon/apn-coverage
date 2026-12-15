@@ -1,0 +1,52 @@
+{
+  "generator": "8->7 trims of the 27 QAM base tables",
+  "parent_law": "uniform over parents, alpha and beta uniform on nonzero masks",
+  "proposals": 1755675,
+  "accepted_proposals": 0,
+  "acceptance_rate": 0.0,
+  "distinct_accepted_tables": 0,
+  "parents_with_accept": 0,
+  "catalog_classes": 488,
+  "classes_reached": 0,
+  "top10": [],
+  "smallest10": [],
+  "reached_below_1pct": {
+    "classes": 0,
+    "total_mass": 0.0
+  },
+  "reached_classes_sharing_odds": [],
+  "reached_classes_in_catalog_odds_collision_groups": [],
+  "catalog_odds_collision_groups": [
+    "300|413",
+    "486|487"
+  ],
+  "expected_unseen_mass_after_n_accepted": {},
+  "smallest_n_with_expected_unseen_le_0.01": null,
+  "byte_repeat_probability_sum_table_p2": 0.0,
+  "class_repeat_probability_sum_class_p2": 0.0,
+  "classification": {
+    "shortlist_sizes": {},
+    "attempts_verified": null,
+    "attempts_exhausted": null,
+    "wall_ms_verified_informational": null,
+    "wall_ms_exhausted_informational": null,
+    "search_cap": 1073741824,
+    "clock": "none"
+  },
+  "feasibility_rule": "usable iff classes_reached >= 3 and accepted_proposals >= 100",
+  "usable_for_stopping_experiment": false,
+  "checks": {
+    "sources_match_tmp_inputs": true,
+    "numpy_direct_equals_cpp_accepts": true,
+    "accepted_tables_ddt_max_2": true,
+    "polar_rule_agrees_on_all_proposals": true,
+    "odds_shortlists_match_numpy": true,
+    "one_verified_map_per_table_others_exhausted": true,
+    "witnesses_checked_by_numpy": 0
+  },
+  "raw_sha256": {
+    "accepted.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stats.csv": "cee6451dccf047a902354121473c268020ad872167e98a874f2198dd6ec1ef81",
+    "tables.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "experiment": "q09-coverage/r3-review-20261213/trim-generator/stopping",
+  "seed": 2026121302,
+  "smoke_seed": 2026121392,
+  "expectation_seed": 2026121393,
+  "bits": 6,
+  "horizon": 8192,
+  "trials_per_host": 8,
+  "conditions": [
+    "gen",
+    "fresh"
+  ],
+  "policies": [
+    "S",
+    "M"
+  ],
+  "max_refs": 64,
+  "seed_layout": "proposals: SeedSequence([seed, 0, host, trial, 0]) shared by both conditions; fresh A, B, R: SeedSequence([seed, 1, host, trial, 1|2|3])",
+  "law": {
+    "total": 1453,
+    "weights": {
+      "1": 160,
+      "2": 2,
+      "3": 0,
+      "4": 139,
+      "5": 125,
+      "6": 153,
+      "7": 138,
+      "8": 146,
+      "9": 148,
+      "10": 8,
+      "11": 0,
+      "12": 414,
+      "13": 20
+    }
+  },
+  "generator": {
+    "accepted_proposals": 1453,
+    "distinct_tables": 1451,
+    "proposals_sharing_a_table": [
+      [
+        77,
+        80,
+        81
+      ]
+    ],
+    "byte_repeat_probability": 0.0006910732191838894,
+    "class_repeat_probability": 0.15066390868928656,
+    "checks": [
+      "accepted.bin, proposals.csv.gz and law.csv equal the frozen enumeration files",
+      "records and labels in the same order; class counts equal the law",
+      "every table rebuilt from its QAPN-7-7 parent with the generator charts",
+      "every table APN (ddt_max 2) and of algebraic degree 2",
+      "every label equals the unique QAPN-6-6 class with the same ODDS"
+    ]
+  },
+  "catalog_odds_fnv1a64": {
+    "1": "cd28bff7c9994250",
+    "2": "8e50f4515c899d9d",
+    "3": "576847ffef79e30f",
+    "4": "c6de640e66ba0127",
+    "5": "fc5362601c92f57b",
+    "6": "64bb38866694071b",
+    "7": "ecd2ae7ed509dbcb",
+    "8": "53c4b56744152540",
+    "9": "189420252cf90b8b",
+    "10": "edc9b3c68be90431",
+    "11": "77a5bc5f131a0e6b",
+    "12": "d7478095aab473f3",
+    "13": "566ebde9a99352fb"
+  },
+  "protocol_sha256": "555e3a2cc5a6aa63741845d97752b4f4f4af7208a19240fdfc4a6a381bec632a",
+  "analysis_sha256": {
+    "prepare.py": "b8c1b29586bc6b643ec45b95469162b473b71c5bf33b6a9db9d392192c7969a8",
+    "score.py": "e5dcbadb1cff225090de8a50fa34410a4e56c2bc1e55441465ec5a65d973d315",
+    "expectations.py": "abbc7c832776b98da4448205655c88bb21a01b3c5d4519bf2fe4ab31235fcc33"
+  },
+  "read_only_sources_sha256": {
+    "4.6-other-class-laws/trim-generator/output/v1/accepted.bin": "83ae8829dc4e0e4310088396e9404f53c06983399255551b0b4368fa2a30be6e",
+    "4.6-other-class-laws/trim-generator/trim76/proposals.csv.gz": "0a2ba2c2aa179cf243d38ee9c98babe7ab22ebee3e3c0ba314cee16caee3e3c0",
+    "4.6-other-class-laws/trim-generator/trim76/law.csv": "92cb72bbee5d78338550de3b73d3111d92117b2b3855ad3ecfcecf82af21ee3b",
+    "4.6-other-class-laws/trim-generator/trim76/summary.json": "9879c60a3602e69cabda3dda80e7a16da69e35adfe35d5dca836757a0ba8cb71",
+    "4.6-other-class-laws/trim-generator/PROTOCOL.md": "4d3a9a057c1a06b8b997fc62dfd2358a8908b771b1ef522dff7d7c3a79c1872d",
+    "4.6-other-class-laws/trim-generator/input_manifest.json": "d29044796318e156d0bc3d5663ccb0101d84528bf10615927c49cb8ba3976e16",
+    "4.6-other-class-laws/trim-generator/output_manifest.json": "b4024c11ee0f5f134fd3e9c903f4cede876e7a87e8dfd89a452cdb95d5343380",
+    "data/qapn/QAPN-6-6": "74fba5a5b95d16a21bbafe262041a10ba0bec5c0e4120413315d3741fae478fe",
+    "data/qapn/QAPN-7-7": "d829626bacfe76b8de55d41cec43edd1708e9984ece3f750692fd69623e0e0a0",
+    "4.5-spectral-collision/nbit/ea.hpp": "140767ce904943ad962116cf1cc48d0897690393f301c33dbe25bb7a7c696b23",
+    "4.5-spectral-collision/nbit/present.py": "691f9e797aee94be014d1027f787a30021bef51b1aead6af181b2a96b98ee427",
+    "4.5-spectral-collision/gold-collision/runner.cpp": "4a161528945bf7a755398a05ef8c925db429fd4d64a2ff518a3e8cd4da70efe8",
+    "4.5-spectral-collision/gold-collision/PROTOCOL.md": "2ddd96de8a1dd7b22eed4be7b4a135acefbedac967d2c942cb5869cbcb9fda63",
+    "4.4-fresh-coordinates/reference-policies/runner.cpp": "9f8fc30f5b0782b88902ef350b9e1d3d42585480b3617b2a13599ab55c66537a",
+    "4.4-fresh-coordinates/reference-policies/host.sh": "18ae907575c1425737b06b791e1901e79387fc40842c5ef14c2a2f402b9386a3"
+  },
+  "pre_freeze_outputs_sha256": {
+    "expectations.csv": "29dc711252a7e7842c35c8283d7ca6cd367b61661f033610b8190807c15570c0"
+  },
+  "hosts": {
+    "1": {
+      "ea.hpp": "140767ce904943ad962116cf1cc48d0897690393f301c33dbe25bb7a7c696b23",
+      "runner.cpp": "4a161528945bf7a755398a05ef8c925db429fd4d64a2ff518a3e8cd4da70efe8",
+      "host.sh": "760a03425ec6870e2bb860bc5a168b840c48184570d30bb25fcfcd7e98eb2830",
+      "gen-0.bin": "b5de7aa76d4ea9c265129a90052e29bc458031c342724932a48d593ac9d86b13",
+      "fresh-0.bin": "b3f2626cb7be25dc6d82cb0c22245ccf196f70f24ecbed3751b1927a0e9471bb",
+      "gen-1.bin": "e04b087ad331f0bf72cc38372568463b749e1bf844fbeac5b71d2fd6a6131aef",
+      "fresh-1.bin": "2162ac45931dc6fb39791f7d9d30e5d64f3afc483a1577911e850ccaddb59004",
+      "gen-2.bin": "a0419044f614a1f75ce40eece4b1c3e9f52d8ca62b9eed936c1c4ac7a6f8d189",
+      "fresh-2.bin": "02cf97d2039039cf610f94414944e192031ed448daeead7ebc8c67e5711a6266",
+      "gen-3.bin": "a2355bb00ba437b6bdda71d06f41826f1edff66c62a5a265e2b7a161950997ab",
+      "fresh-3.bin": "d22e216364d66799574fe33aea8e2303cec29c98179e42a71ce465fc6372041d",
+      "gen-4.bin": "22f101b62d9642878e5f13814ffe0c99c30e953fd62466c963b01a4258c883ff",
+      "fresh-4.bin": "7d8e3827d6ae1abf4f866220d2f0b24e29a837ba3cc5bdce5d79af9bfbf5d491",
+      "gen-5.bin": "371ad23ef13e1b2ffbcb0ea083ac9694e18c88bed082ace9f47e9fec0f7f0b28",
+      "fresh-5.bin": "d75d8252a7e1f81bbff9ea7a30a02554ad04798240b331ccc026bdda8d7206db",
+      "gen-6.bin": "5670989f25022a5db0cb27c07840b278ffefae10dead869034673666a5cdd6ea",
+      "fresh-6.bin": "1d9a9c0613458259db62daadaf64cbae6d290267070bac66b0c148c75d3df3bd",
+      "gen-7.bin": "bb885bbbaee4a709ccf461bed1bde2a39a358a88f075cff2934141effe9e6b81",
+      "fresh-7.bin": "638a9255704a2e92a0bd9f37dde6fe7a94a629b219cd0aa61d66586f5e58cee9"
+    },
+    "2": {
+      "ea.hpp": "140767ce904943ad962116cf1cc48d0897690393f301c33dbe25bb7a7c696b23",
+      "runner.cpp": "4a161528945bf7a755398a05ef8c925db429fd4d64a2ff518a3e8cd4da70efe8",
+      "host.sh": "760a03425ec6870e2bb860bc5a168b840c48184570d30bb25fcfcd7e98eb2830",
+      "gen-0.bin": "dc5de8f7d7869e21953cd4ce6ab11ae238007e8e87cddd04cf72f086bb21552a",
+      "fresh-0.bin": "60565d0f5788dd8e76b1633a80618e6f8690244583ef02dbb27e61a49a2b2913",
+      "gen-1.bin": "c1078224e3eee38d88ebb834547a8a1c1b1ee3098bb22442c64124fa35a5f436",
+      "fresh-1.bin": "21d18ff18eb56f065b445f5ff00f6e92a30ef73924951dfb957ec2adb18ada03",
+      "gen-2.bin": "88fd04488bc946abbb3201ac9a150039b3dd0c8e6104ec5f6805983d1a37958d",
+      "fresh-2.bin": "752b8df793424d457da16dae4d811e5bbb5fd8ce315a105018c7890685742029",
+      "gen-3.bin": "10e77923671357ae18f442b0c56968645caa2fb53cc789b96547e972e3c8f482",
+      "fresh-3.bin": "a0e8498bd7791cdc9956435bcddca4f6b2cfbbb306a39e74d76ba6952ca9124e",
+      "gen-4.bin": "56cf4bca797c36477a08e718d1107c3b842d4bca6236a2062d9162bff3dca79f",
+      "fresh-4.bin": "48c50dc2344204f154afe97a6f8c6215b953755b3f16bb9fffbd8f24222f0875",
+      "gen-5.bin": "75e6e858b345a3d5a50724bd7f82e24668e12812ef100a22178070a887fc0549",
+      "fresh-5.bin": "1141f1b27350b63b8b72472f0f4bc8f2668fba1693fa64f0089026004c640075",
+      "gen-6.bin": "0d081c968ab7b27421d91cb46b67a5e68aa77c1a9c36d95c1dca96dd6a574f6c",
+      "fresh-6.bin": "69dbac3ade84fc31fc6aaac15b0e8a1dc0ed6fbb47f5dd18b8280ac10a3c0877",
+      "gen-7.bin": "4496956978c8bf96b57de7ec4a1c4fd37bed54e149e1ef7fef7c91fd8a28ce4d",
+      "fresh-7.bin": "3f6009829b1e70daae70b143d97a5bf4f24209111e8eb4d3ffa562c278ce78f5"
+    }
+  },
+  "local_oracle_sha256": {
+    "oracle-1-0.bin": "73ebb2591725ccda04cc7056cd62e66c1a610a4550ade4c4650603e21b2d3df5",
+    "proposals-1-0.bin": "6a4757eaea43aea3744d0ef0604ee14ec52dda1fc498f7608ce57fa148427164",
+    "oracle-1-1.bin": "e325d2d42c4e3645bbfce7f40de6bc838d3825d1d53c540548da0c6018cf4b8e",
+    "proposals-1-1.bin": "e984d9e074faf6982622b4028e3679b556c9c35875b0dfc7d2ce4f86a5ab23f6",
+    "oracle-1-2.bin": "e883605ba2b8561aedf13ff746e82c102dbd166a32ae450b7d19c588ce9f393d",
+    "proposals-1-2.bin": "d5ca92671448fdeaa987497bbc55fc5fef74d99f166dd762fe37b363e3fb4d68",
+    "oracle-1-3.bin": "5d2242da5afbdeaad8cb783179c1c1aa60253ecb7038f3254e7f89f443139063",
+    "proposals-1-3.bin": "dc47fb0d1dc90e2fdbaf037890a82e2506b82a425f8906b3790fbc0cc48d81b2",
+    "oracle-1-4.bin": "db2637fe51971cbeb2ad754673afc9c4b2aceb9cac263f94d6f5197212c9395d",
+    "proposals-1-4.bin": "404837a35a07833165e00952e12a98617334a37e1f44e398d8ce561cffcc0b38",
+    "oracle-1-5.bin": "03da274d4d7f5b524a7c2f4d066be983f110483dd94463d6f2059d71850238c5",
+    "proposals-1-5.bin": "285ef35ef58654dedd0f126bb4cf4ec49c44d9d8c61cf6d3a7b5b8dc85c192ec",
+    "oracle-1-6.bin": "3a7da80299effb5e860d2604e025280a2642b450a6bda3ba54f04102ae297dca",
+    "proposals-1-6.bin": "7c828ec4ad21d352f762101e0420340f38f9312e77783ac37df0ddeef74e7e16",
+    "oracle-1-7.bin": "a6335632e2829af2ba51d345084ab240319c5873f91a8620503ea16dc026109d",
+    "proposals-1-7.bin": "80581c464b04514bc076e9f72dec9f1322c313cb1085c8fb1b4883153434082f",
+    "oracle-2-0.bin": "f80bf292049057984e8d807acc3be63a0b78ba99bb305a256f015ef38ffed6b7",
+    "proposals-2-0.bin": "6bf403f3e62f7b0ae7d24df50a8c63d17dc87dd65551109ffb9b7a739765285f",
+    "oracle-2-1.bin": "32d31089aff454d7d8433df376d155adab57a025d2be1223bac9b016ef698e41",
+    "proposals-2-1.bin": "ea03fb0894d6a2b1fba45311b4b707ce1fc0f04619d671245549e893115b7b98",
+    "oracle-2-2.bin": "10bba169c84184ee6ea923e2d1a7812f21127dfc45a00fa9ccbbc1f2cafe460e",
+    "proposals-2-2.bin": "99e496b4f67bcfcd0dcbfd99404a8a1ba33a75e3d0ff7f81f917ccb5c14b771f",
+    "oracle-2-3.bin": "26db67ffeaa2a976a224def5b2189c34501d66a8c4fdde71f72101dcc3ed4ea5",
+    "proposals-2-3.bin": "62b625898dcd8592606c540dd40ccb13ee63f522180104d8038c70d864352fdf",
+    "oracle-2-4.bin": "72dc94e27bfca7b3dc17238a41df913cea7c30cc05c58f8ccf5a44d86fd57289",
+    "proposals-2-4.bin": "254090d1bacab0e7ca30cfc351d758f21bc00d2c7d6ad212bbf3ecbfcc3272b5",
+    "oracle-2-5.bin": "5b89a9042e2a3eb16220abc3a1dd982c6c3a81542190bf6b5666a04c80c84008",
+    "proposals-2-5.bin": "e13751e787eae4a4961e66b552639d76cb92e80dbfa178da44cb8a40925a79ec",
+    "oracle-2-6.bin": "e8dae79da59b80efad8b128e627d8c30fdd9d0de17ff27cbc57b67837d8d03ed",
+    "proposals-2-6.bin": "29aba0cac4a35ba05915377c9abd0af87bdeff2941594a8fe167501b341bcaa0",
+    "oracle-2-7.bin": "15fcda2f11b3e93ffa59ff38447d2697ffd2535336eee405b661ce102e172d3a",
+    "proposals-2-7.bin": "9bff813e3872e55a2823871958502c2975eb42a874ccb514c147afeeccaee2e6"
+  },
+  "distinct_tables": {
+    "gen": {
+      "tables": 131072,
+      "distinct": 1451,
+      "min_distinct_per_stream": 1442,
+      "max_distinct_per_stream": 1449,
+      "tables_in_more_than_one_stream": 1451
+    },
+    "fresh": {
+      "tables": 131072,
+      "distinct": 131072,
+      "min_distinct_per_stream": 8192,
+      "max_distinct_per_stream": 8192,
+      "tables_in_more_than_one_stream": 0
+    }
+  }
+}

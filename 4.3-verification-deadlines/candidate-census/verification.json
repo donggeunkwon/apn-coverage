@@ -1,0 +1,51 @@
+{
+  "seed": 612120971,
+  "independent_campaigns": 32768,
+  "paired_endpoints": 327680,
+  "scalar_campaigns": 12,
+  "scalar_endpoints_crosschecked": 120,
+  "direct_scalar_checks": "full 64-bit candidate/route and permutation checksums; every endpoint counter by independent score-history gate and native-vs-Python mixture",
+  "matched_uniform_old_masks_exact": true,
+  "deep_all_active_recursion": [
+    {
+      "generator": "class_balanced",
+      "r": "0.005",
+      "analytic_all_active_after_warmup": 0.5483475522950005,
+      "empirical_rate": 0.55029296875,
+      "standardized_deviation": 0.35381595903422935
+    },
+    {
+      "generator": "archive_weighted",
+      "r": "0.005",
+      "analytic_all_active_after_warmup": 0.5483475522950005,
+      "empirical_rate": 0.552490234375,
+      "standardized_deviation": 0.7534361238397831
+    },
+    {
+      "generator": "class_balanced",
+      "r": "0.01001",
+      "analytic_all_active_after_warmup": 0.0039050088246964194,
+      "empirical_rate": 0.0030517578125,
+      "standardized_deviation": -1.238255871575299
+    },
+    {
+      "generator": "archive_weighted",
+      "r": "0.01001",
+      "analytic_all_active_after_warmup": 0.0039050088246964194,
+      "empirical_rate": 0.0037841796875,
+      "standardized_deviation": -0.17534979326388608
+    }
+  ],
+  "file_sha256": {
+    "census.json": "2904aee28f59d62ae03413fd93b5fcdf551a3be65394577e3452ede53d4d2f97",
+    "candidates.csv": "621dce1506aa8225c7a69698fe2dce018755337b8fe95da30e73059796bf7951",
+    "proofs.csv": "a2f184b151de9f5048e719bd687497d8cfeb9a01a350b6dc2e30924d2b87d657",
+    "replay.cpp": "462dbdaa7737bdc9d47c3d2ddffa83d687e353e189bb7ae7d1df00273904065f",
+    "replay.json": "751695fe4c1817c545f89961f6ad486632023eaacd26c522d2635b0a72e1499e",
+    "campaigns.csv.gz": "9340ccb8689ba7f20991b23a0a089bbf612dcebffe1c3dc25a3f8c948a12e927",
+    "paths.csv.gz": "bf643e255fb2b21469c90737e1494e8675aabe42d94cdebf6ae232ca8067be40",
+    "summary.csv": "b17e41d2479c7c685d7b76d4495665755fdaeab43f0966dd55c71c34838b5ae6",
+    "paired.csv": "acc4d5e29eec374507b2181c9b62892621ce8e36a3eabe5e6ab30e08055fdce1",
+    "mask_mass.csv": "d075c4981665bab349efe055ceb8b3a606059e051424e0d8e8b8835c121fc015"
+  }
+}

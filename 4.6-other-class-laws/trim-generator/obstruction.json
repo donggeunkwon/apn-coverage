@@ -1,0 +1,314 @@
+{
+  "status": "post-hoc diagnostic, decided after the 8->7 enumeration returned 0 APN trims",
+  "criterion": "trim (alpha, beta) APN iff every nonzero w with w.beta = 0 has r_w = 0, or r_w = 2 with radical R_w not inside H_alpha",
+  "control_6_to_5": {
+    "proposals": 51597,
+    "direct_apn": 906,
+    "criterion_apn": 906,
+    "identical_sets": true
+  },
+  "qam_8_to_7": {
+    "proposals": 1755675,
+    "criterion_apn_trims": 0,
+    "offending_components_per_trim_histogram": {
+      "2": 32,
+      "3": 384,
+      "4": 3396,
+      "5": 14473,
+      "6": 48748,
+      "7": 97072,
+      "8": 175092,
+      "9": 247533,
+      "10": 299716,
+      "11": 306386,
+      "12": 249744,
+      "13": 173097,
+      "14": 88372,
+      "15": 37916,
+      "16": 10100,
+      "17": 3191,
+      "18": 316,
+      "19": 98,
+      "20": 4,
+      "21": 5
+    },
+    "direct_sample_checked_trims": 2700,
+    "sample_seed": [
+      20261213,
+      87
+    ],
+    "parents": [
+      {
+        "parent_qam_class": 0,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 6
+      },
+      {
+        "parent_qam_class": 1,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 4
+      },
+      {
+        "parent_qam_class": 2,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 3
+      },
+      {
+        "parent_qam_class": 3,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 4
+      },
+      {
+        "parent_qam_class": 4,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 3
+      },
+      {
+        "parent_qam_class": 5,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 3
+      },
+      {
+        "parent_qam_class": 6,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 4
+      },
+      {
+        "parent_qam_class": 7,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 4
+      },
+      {
+        "parent_qam_class": 8,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 4
+      },
+      {
+        "parent_qam_class": 9,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 3
+      },
+      {
+        "parent_qam_class": 10,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 4
+      },
+      {
+        "parent_qam_class": 11,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 3
+      },
+      {
+        "parent_qam_class": 12,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 4
+      },
+      {
+        "parent_qam_class": 13,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 4
+      },
+      {
+        "parent_qam_class": 14,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 3
+      },
+      {
+        "parent_qam_class": 15,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 3
+      },
+      {
+        "parent_qam_class": 16,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 3
+      },
+      {
+        "parent_qam_class": 17,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 3
+      },
+      {
+        "parent_qam_class": 18,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 3
+      },
+      {
+        "parent_qam_class": 19,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 3
+      },
+      {
+        "parent_qam_class": 20,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 3
+      },
+      {
+        "parent_qam_class": 21,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 2
+      },
+      {
+        "parent_qam_class": 22,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 5
+      },
+      {
+        "parent_qam_class": 23,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 4
+      },
+      {
+        "parent_qam_class": 24,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 2
+      },
+      {
+        "parent_qam_class": 25,
+        "components_by_radical_dim": {
+          "0": 170,
+          "2": 85
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 0,
+        "min_offending_components_per_trim": 6
+      },
+      {
+        "parent_qam_class": 26,
+        "components_by_radical_dim": {
+          "0": 186,
+          "2": 65,
+          "4": 4
+        },
+        "criterion_apn_trims": 0,
+        "betas_blocked_by_radical_dim_ge_4": 239,
+        "min_offending_components_per_trim": 2
+      }
+    ]
+  }
+}

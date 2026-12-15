@@ -1,0 +1,44 @@
+{
+  "generator": "main",
+  "build": {
+    "compiler": "g++.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r1) 16.1.0",
+    "flags": [
+      "-std=c++20",
+      "-O3",
+      "-DNDEBUG",
+      "-static",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror"
+    ],
+    "exe_sha256": "d79ecda19628f208d55bc50ba31bd9f208b99a80b7b1999a3e3ee8e401078509",
+    "trim_cpp_sha256": "904935fd82544c896c82ff8ed3ba1770059329db668e6601748f20f848b0fc94",
+    "ea_hpp_sha256": "140767ce904943ad962116cf1cc48d0897690393f301c33dbe25bb7a7c696b23"
+  },
+  "inputs_sha256": {
+    "catalog6.bin": "fe8f7d1261731664b0ad14853971ac044d078159ccb573cf4d4a5eed3a47aea9",
+    "catalog7.bin": "f9356f92f5f4f5e9b6ce98827f34b4566951c1ea6e5927c7671f8db7250e1052"
+  },
+  "parents_file": "data/qam/bank/refs.bin",
+  "parents_sha256": "e710d2b0a8b254253fc03b96db3f2d8c5792867f24cd983aa60b001468f75004",
+  "enum": {
+    "cmd": [
+      "4.6-other-class-laws/trim-generator/output/build-win/trim.exe",
+      "enum",
+      "8",
+      "data/qam/bank/refs.bin",
+      "4.6-other-class-laws/trim-generator/output/main/accepted.bin",
+      "4.6-other-class-laws/trim-generator/output/main/stats.csv"
+    ],
+    "stdout": "M=8 parents=27 proposals=1755675 accepted=0 disagreements=0 wall_s=0.553812\n",
+    "wall_s": 0.682
+  },
+  "accepted": 0,
+  "distinct_tables": 0,
+  "sha256": {
+    "accepted.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stats.csv": "cee6451dccf047a902354121473c268020ad872167e98a874f2198dd6ec1ef81",
+    "tables.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

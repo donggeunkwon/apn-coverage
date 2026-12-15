@@ -1,0 +1,77 @@
+{
+  "inputs_sha256": {
+    "4.3-verification-deadlines/untimed-replay/run.py": "d25502432969c06fc46d1993af0525bd311b5b8ed4f2fc925b1e4c8d0760ca0b",
+    "4.3-verification-deadlines/untimed-replay/check_streams.py": "c999ff0062e892fd70f318ebede72451cd572193e9a5e237e546c1ab9bc5e3c4",
+    "4.3-verification-deadlines/candidate-census/census.json": "2904aee28f59d62ae03413fd93b5fcdf551a3be65394577e3452ede53d4d2f97",
+    "4.3-verification-deadlines/candidate-census/proofs.csv": "a2f184b151de9f5048e719bd687497d8cfeb9a01a350b6dc2e30924d2b87d657",
+    "4.3-verification-deadlines/candidate-census/candidates.csv": "621dce1506aa8225c7a69698fe2dce018755337b8fe95da30e73059796bf7951",
+    "data/qam/rare-manifest.json": "93acd244347c95c9a8ac44dce1bb7f4c2dc057880716c4fab37422cb7275c812"
+  },
+  "outputs_sha256": {
+    "campaigns.csv.gz": "0d578dc497c7230673970b23375739f24ff6c2a282bcbeccec481d5adfba56cd",
+    "summary.csv": "9de5d9e8ca3ed68a9326192d8d9f82af14ba41e2a29d0c09860cded5316015d8",
+    "paired.csv": "be71b10cbb2faa0ee4ad3db9ee0c74a7cd741a2c2107eb0646de526ad40e71e5",
+    "primary_raw_repeats.csv": "0558c56a51b23452d7c985aa2a2e83d9acc7bf4d20a316d6659af676e66191dd"
+  },
+  "masters": {
+    "natural": 1203116817,
+    "rare": 1203116879
+  },
+  "streams": 4096,
+  "draws_per_stream": 3744,
+  "pointwise_checks": 30670848,
+  "scalar_endpoints_checked": 96,
+  "oracle_from": "all raw draws",
+  "primary": {
+    "law": "rare",
+    "cap": 16384,
+    "gate": "quiet64",
+    "budget": 2048,
+    "campaigns": 2048,
+    "correct": 823,
+    "false": 0,
+    "abstain": 1225,
+    "correct_rare_unseen": 667,
+    "correct_prior_u": 823,
+    "correct_with_n": 823,
+    "joint": 667,
+    "mean_draws": 1953.2734375
+  },
+  "primary_cp95": [
+    0.3054048650115412,
+    0.3464624839952631
+  ],
+  "first_primary_example": {
+    "law": "rare",
+    "trial": 0,
+    "cap": 16384,
+    "gate": "quiet64",
+    "budget": 2048,
+    "draws": 1744,
+    "declared": 1,
+    "correct": 1,
+    "false": 0,
+    "missing_rows": 34,
+    "missing_classes": 1,
+    "rare_never_drawn": 1,
+    "pending_u": 46,
+    "pending_n": 16,
+    "prior_u_count": 46,
+    "active": 1197,
+    "active_y": 2,
+    "joint": 1,
+    "final_e": 206.34086346896854,
+    "master": 1203116879,
+    "blind_candidate": 117,
+    "first_timeout_draw": 5,
+    "raw_sha256": "62c21991dda77b798458ea374c713c762b5452d288cb32d045b2f40fd2f56e42",
+    "actual_attempts": 16384,
+    "shortlist_mask": 1024,
+    "timeout_status": "U",
+    "subsequent_identical_raw_draws_before_stop": 9,
+    "true_unvisited_class_ids": [
+      0
+    ]
+  },
+  "numpy": "2.4.4"
+}

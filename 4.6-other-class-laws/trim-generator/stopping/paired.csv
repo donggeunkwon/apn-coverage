@@ -1,0 +1,17 @@
+comparison,within,limit_s,first,second,streams,both,first_only,second_only,neither,mcnemar_p
+S_vs_M,gen,1.5,S,M,16,16,0,0,0,1.0
+S_vs_M,fresh,1.5,S,M,16,16,0,0,0,1.0
+gen_vs_fresh,S,1.5,gen,fresh,16,16,0,0,0,1.0
+gen_vs_fresh,M,1.5,gen,fresh,16,16,0,0,0,1.0
+policy_vs_ideal,gen/S,1.5,S,ideal_all_classes,16,16,0,0,0,1.0
+policy_vs_ideal,gen/M,1.5,M,ideal_all_classes,16,16,0,0,0,1.0
+policy_vs_ideal,fresh/S,1.5,S,ideal_all_classes,16,16,0,0,0,1.0
+policy_vs_ideal,fresh/M,1.5,M,ideal_all_classes,16,16,0,0,0,1.0
+S_vs_M,gen,45.0,S,M,16,16,0,0,0,1.0
+S_vs_M,fresh,45.0,S,M,16,16,0,0,0,1.0
+gen_vs_fresh,S,45.0,gen,fresh,16,16,0,0,0,1.0
+gen_vs_fresh,M,45.0,gen,fresh,16,16,0,0,0,1.0
+policy_vs_ideal,gen/S,45.0,S,ideal_all_classes,16,16,0,0,0,1.0
+policy_vs_ideal,gen/M,45.0,M,ideal_all_classes,16,16,0,0,0,1.0
+policy_vs_ideal,fresh/S,45.0,S,ideal_all_classes,16,16,0,0,0,1.0
+policy_vs_ideal,fresh/M,45.0,M,ideal_all_classes,16,16,0,0,0,1.0

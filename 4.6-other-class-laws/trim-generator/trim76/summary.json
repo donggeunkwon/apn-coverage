@@ -1,0 +1,177 @@
+{
+  "generator": "7->6 trims of the 488 QAPN-7-7 classes (trim6 validation, fallback)",
+  "parent_law": "uniform over parents, alpha and beta uniform on nonzero masks",
+  "proposals": 7870952,
+  "accepted_proposals": 1453,
+  "acceptance_rate": 0.00018460282822204988,
+  "distinct_accepted_tables": 1451,
+  "parents_with_accept": 438,
+  "catalog_classes": 13,
+  "classes_reached": 11,
+  "top10": [
+    {
+      "class": 12,
+      "accepted_proposals": 414,
+      "probability": 0.28492773571920166
+    },
+    {
+      "class": 1,
+      "accepted_proposals": 160,
+      "probability": 0.11011699931176876
+    },
+    {
+      "class": 6,
+      "accepted_proposals": 153,
+      "probability": 0.10529938059187888
+    },
+    {
+      "class": 9,
+      "accepted_proposals": 148,
+      "probability": 0.1018582243633861
+    },
+    {
+      "class": 8,
+      "accepted_proposals": 146,
+      "probability": 0.10048176187198898
+    },
+    {
+      "class": 4,
+      "accepted_proposals": 139,
+      "probability": 0.0956641431520991
+    },
+    {
+      "class": 7,
+      "accepted_proposals": 138,
+      "probability": 0.09497591190640055
+    },
+    {
+      "class": 5,
+      "accepted_proposals": 125,
+      "probability": 0.08602890571231935
+    },
+    {
+      "class": 13,
+      "accepted_proposals": 20,
+      "probability": 0.013764624913971095
+    },
+    {
+      "class": 10,
+      "accepted_proposals": 8,
+      "probability": 0.0055058499655884375
+    }
+  ],
+  "smallest10": [
+    {
+      "class": 2,
+      "accepted_proposals": 2,
+      "probability": 0.0013764624913971094
+    },
+    {
+      "class": 10,
+      "accepted_proposals": 8,
+      "probability": 0.0055058499655884375
+    },
+    {
+      "class": 13,
+      "accepted_proposals": 20,
+      "probability": 0.013764624913971095
+    },
+    {
+      "class": 5,
+      "accepted_proposals": 125,
+      "probability": 0.08602890571231935
+    },
+    {
+      "class": 7,
+      "accepted_proposals": 138,
+      "probability": 0.09497591190640055
+    },
+    {
+      "class": 4,
+      "accepted_proposals": 139,
+      "probability": 0.0956641431520991
+    },
+    {
+      "class": 8,
+      "accepted_proposals": 146,
+      "probability": 0.10048176187198898
+    },
+    {
+      "class": 9,
+      "accepted_proposals": 148,
+      "probability": 0.1018582243633861
+    },
+    {
+      "class": 6,
+      "accepted_proposals": 153,
+      "probability": 0.10529938059187888
+    },
+    {
+      "class": 1,
+      "accepted_proposals": 160,
+      "probability": 0.11011699931176876
+    }
+  ],
+  "reached_below_1pct": {
+    "classes": 2,
+    "total_mass": 0.006882312456985546
+  },
+  "reached_classes_sharing_odds": [],
+  "reached_classes_in_catalog_odds_collision_groups": [],
+  "catalog_odds_collision_groups": [],
+  "expected_unseen_mass_after_n_accepted": {
+    "16": 0.14902724236616746,
+    "32": 0.03962682237153447,
+    "64": 0.011749348831280822,
+    "128": 0.0062065185102125504,
+    "256": 0.0027031939045419734,
+    "512": 0.0010173228030527235,
+    "1024": 0.0003552040221351948,
+    "2048": 8.203613594340969e-05,
+    "4096": 4.881234088783017e-06,
+    "8192": 1.7309907292340912e-08
+  },
+  "smallest_n_with_expected_unseen_le_0.01": 76,
+  "byte_repeat_probability_sum_table_p2": 0.0006910732191838893,
+  "class_repeat_probability_sum_class_p2": 0.15066390868928656,
+  "classification": {
+    "shortlist_sizes": {
+      "1": 1451
+    },
+    "attempts_verified": {
+      "n": 1451,
+      "median": 1598.0,
+      "p90": 3660.0,
+      "max": 4944.0
+    },
+    "attempts_exhausted": null,
+    "wall_ms_verified_informational": {
+      "n": 1451,
+      "median": 0.4269,
+      "p90": 1.2984,
+      "max": 2.5242
+    },
+    "wall_ms_exhausted_informational": null,
+    "search_cap": 1073741824,
+    "clock": "none"
+  },
+  "feasibility_rule": "usable iff classes_reached >= 3 and accepted_proposals >= 100",
+  "usable_for_stopping_experiment": true,
+  "checks": {
+    "sources_match_tmp_inputs": true,
+    "numpy_direct_equals_cpp_accepts": true,
+    "accepted_tables_ddt_max_2": true,
+    "polar_rule_agrees_on_all_proposals": true,
+    "odds_shortlists_match_numpy": true,
+    "one_verified_map_per_table_others_exhausted": true,
+    "witnesses_checked_by_numpy": 1451,
+    "trim6_classes_csv_reproduced": true,
+    "trim6_parents_csv_reproduced": true
+  },
+  "raw_sha256": {
+    "accepted.bin": "83ae8829dc4e0e4310088396e9404f53c06983399255551b0b4368fa2a30be6e",
+    "classify.csv": "3cd00288d447a36d96df068cbd363b493cda783b05ea1e8dd787848cfa8c88a6",
+    "stats.csv": "9867418045316cc427ce9e46bd538024a1c759e92140e9ec911d2d58a87cfa1e",
+    "tables.bin": "c36cecdce41d88a1e8f890e68a5a48082e221ee241d9a1d635de88efc359a338"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "eight": {
+    "forward": 144896,
+    "independent_output": "Direct CSV and original polynomial evaluation agree on all 144,896 pairs.",
+    "invertible_coordinate_maps": 1132,
+    "raw_byte_matches": 0,
+    "reverse": 144896,
+    "tables": 566,
+    "targets": {
+      "1.1": 36,
+      "1.2": 30,
+      "1.3": 36,
+      "1.4": 30,
+      "1.5": 72,
+      "2.1": 362
+    }
+  },
+  "runtime": {
+    "host": "server1",
+    "ledger_sha256": "75cb5bb63caa44f50285ba9aacec04c586144bb7d168501ba2cb3d5eabdbc3e7",
+    "operating_system": "Linux",
+    "process_cpu_seconds": 1.9822579990000002,
+    "python": "3.12.3",
+    "sha256": {
+      "PROTOCOL.md": "3512e700efdb7c0592c793354329eccdf0efdf74c7c7df7f37f4f7940dc9ac9a",
+      "anchor-certificate.csv": "f65086316f0c004777c7c39723c64483e0dfb0ccca84e18ac30ee5ddf4ddfb21",
+      "apn_all.json": "63fee0e355a01550f5301cf887d18722a4b8966544f487ca8c5e472a8af2cba2",
+      "check_direct.py": "0a1057b3b26ff45717063723867262dc7117a5e067567e28549e22f86b61e9f7",
+      "composed.csv": "674bb24b8e5f843bbb7e992075bfb463f72f0c45274d80017b359e0e3cb9a9f9",
+      "run_controls.py": "42807cb6d71f0b16cc068e5191f5a1f453224df4e0e7d04a2ced5993427156bc"
+    }
+  },
+  "sequential": {
+    "alpha": 0.005,
+    "cadence": 16,
+    "epsilon": 0.01,
+    "fixed_eight": [
+      {
+        "capped_mean": 624.0,
+        "finite_horizon_crossing": 1.0,
+        "upper_label_mass": 0.0
+      },
+      {
+        "capped_mean": 1121.6339612456807,
+        "finite_horizon_crossing": 0.999921888780287,
+        "upper_label_mass": 0.0017667844522968198
+      },
+      {
+        "capped_mean": 3738.126970301992,
+        "finite_horizon_crossing": 0.0022346252481998037,
+        "upper_label_mass": 0.01060070671378092
+      },
+      {
+        "capped_mean": 3744.0,
+        "finite_horizon_crossing": 0.0,
+        "upper_label_mass": 1.0
+      }
+    ],
+    "fixed_gold_false": {
+      "capped_mean": 3734.440353856045,
+      "finite_horizon_crossing": 0.0039050088246964237,
+      "upper_label_mass": 0.01001
+    },
+    "fixed_gold_unsafe_merge_false": 1.0,
+    "growing_gold_false_exact": 0.0018776906502863313,
+    "horizon": 3744,
+    "n_pure_known_stop": 624
+  },
+  "seven": [
+    {
+      "anchors": {
+        "6258": 127
+      },
+      "catalog_class": 487,
+      "exponent": 3,
+      "lut_sha256": "63ec1dd5b5d1d785e0e7eea3e03fdd159ad299c9531e19b0168c25ed3839f2b7",
+      "odds": {
+        "0": 9906,
+        "2": 5461,
+        "6": 889
+      },
+      "ortho_sha256": "f3ca5cf2f9cfa4ec9ae45d73ee9bf3d95b74d465eb1f61c1472955656dfe3556"
+    },
+    {
+      "anchors": {
+        "6090": 127
+      },
+      "catalog_class": 486,
+      "exponent": 9,
+      "lut_sha256": "594f8111332e1aafccddbec1ae9ac5917a1410650f2b0d7016575df43c8fddaa",
+      "odds": {
+        "0": 9906,
+        "2": 5461,
+        "6": 889
+      },
+      "ortho_sha256": "57f01a72ac659cec878f3378a5e82135ec63189c1617d1327cb19ee37d72f4dd"
+    }
+  ],
+  "simulation": {
+    "eight": {
+      "all_certificates": {
+        "abstained": 0,
+        "correct": 1024,
+        "false": 0,
+        "mean_charged": 624.0
+      },
+      "raw_identity": {
+        "abstained": 1024,
+        "correct": 0,
+        "false": 0,
+        "mean_charged": 3744.0
+      },
+      "withhold_one": {
+        "abstained": 1,
+        "correct": 1023,
+        "false": 0,
+        "mean_charged": 1095.53125
+      },
+      "withhold_six": {
+        "abstained": 1023,
+        "correct": 1,
+        "false": 0,
+        "mean_charged": 3740.953125
+      }
+    },
+    "seven": {
+      "full_fixed": {
+        "abstained": 1019,
+        "correct": 0,
+        "false": 5,
+        "mean_charged": 3734.140625
+      },
+      "full_growing": {
+        "abstained": 0,
+        "correct": 1022,
+        "false": 2,
+        "mean_charged": 1023.21875
+      },
+      "pending_x9_fixed": {
+        "abstained": 1019,
+        "correct": 0,
+        "false": 5,
+        "mean_charged": 3734.140625
+      },
+      "weak_merge_fixed": {
+        "abstained": 0,
+        "correct": 0,
+        "false": 1024,
+        "mean_charged": 624.0
+      }
+    }
+  }
+}

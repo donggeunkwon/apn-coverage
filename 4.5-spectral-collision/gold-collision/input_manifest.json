@@ -1,0 +1,184 @@
+{
+  "experiment": "q09-coverage/r3-review-20261213/gold-collision",
+  "seed": 2026121301,
+  "calibration_seed": 2026121398,
+  "smoke_seed": 2026121399,
+  "bits": 7,
+  "horizon": 8192,
+  "trials_per_host": 8,
+  "laws": [
+    "L2",
+    "L16",
+    "L256"
+  ],
+  "g_per_256": [
+    128,
+    16,
+    1
+  ],
+  "policies": [
+    "S",
+    "M",
+    "T"
+  ],
+  "max_refs": 64,
+  "bases": {
+    "class0": {
+      "exponent": 3,
+      "sha256": "63ec1dd5b5d1d785e0e7eea3e03fdd159ad299c9531e19b0168c25ed3839f2b7",
+      "odds_cells": {
+        "0": 9906,
+        "2": 5461,
+        "6": 889
+      },
+      "td_values": [
+        6258
+      ]
+    },
+    "class1": {
+      "exponent": 9,
+      "sha256": "594f8111332e1aafccddbec1ae9ac5917a1410650f2b0d7016575df43c8fddaa",
+      "odds_cells": {
+        "0": 9906,
+        "2": 5461,
+        "6": 889
+      },
+      "td_values": [
+        6090
+      ]
+    }
+  },
+  "protocol_sha256": "2ddd96de8a1dd7b22eed4be7b4a135acefbedac967d2c942cb5869cbcb9fda63",
+  "analysis_sha256": {
+    "prepare.py": "765fca8c439c848ff7614c1d0a2c891acb259e38ce764496bb64bfb159b80822",
+    "score.py": "2872363b0dd4b6a11193ceb162fb007f9d2af86e1d1321438fa78d678d6d91f8",
+    "expectations.py": "9c0fb1611f509f4b470a5b16b8af0244b6f228e777db5a4a2fd4ab17b3316d1c"
+  },
+  "read_only_sources_sha256": {
+    "4.5-spectral-collision/nbit/ea.hpp": "140767ce904943ad962116cf1cc48d0897690393f301c33dbe25bb7a7c696b23",
+    "4.5-spectral-collision/nbit/present.py": "691f9e797aee94be014d1027f787a30021bef51b1aead6af181b2a96b98ee427",
+    "4.4-fresh-coordinates/reference-policies/runner.cpp": "9f8fc30f5b0782b88902ef350b9e1d3d42585480b3617b2a13599ab55c66537a",
+    "4.4-fresh-coordinates/reference-policies/score.py": "b9cae90df0dbdcea53e18450dfd6579c2102d1515c46bb0dd192ee85e9e8c4c2",
+    "4.4-fresh-coordinates/reference-policies/host.sh": "18ae907575c1425737b06b791e1901e79387fc40842c5ef14c2a2f402b9386a3",
+    "4.4-fresh-coordinates/reference-policies/input_manifest.json": "2b6fd37fc0b3d6e280268993f4aa7fb1cdb7670175a1b5be73c16242bdd6db76"
+  },
+  "pre_freeze_outputs_sha256": {
+    "expectations.csv": "d4fdd168589d4c3c25ee6eb67b64ea6fb51109983b080b14ed0b00ed31a725db"
+  },
+  "hosts": {
+    "1": {
+      "ea.hpp": "140767ce904943ad962116cf1cc48d0897690393f301c33dbe25bb7a7c696b23",
+      "runner.cpp": "4a161528945bf7a755398a05ef8c925db429fd4d64a2ff518a3e8cd4da70efe8",
+      "host.sh": "d38cf3e1aedf36ede0de50b75d68f35fea9a2d94ce9c8c4cec8f1b0690508a40",
+      "L2-0.bin": "78a0cee91fcaede3d4cee80f990ba15d6d2f78c6e9c50f29af7e278cee21ee3d",
+      "L2-1.bin": "ffc9bd233187ffd9921f9367a3ae8484e2c5cd997ed92464e8628ac857c7613e",
+      "L2-2.bin": "b8081b212d3357fd0bfeaef97e40d7cb68b400e0fa88356ace073a765cd0017e",
+      "L2-3.bin": "81c7a10c5f63a4edae13921f305df212861331665302ffe55489d7e4a0ffd5e4",
+      "L2-4.bin": "2f3ccd9c37da1179bb85b5ed66ddae3ae51d68be280e9f84fbe5babcf09951e4",
+      "L2-5.bin": "76a3fd4ffe58f48791d6fb0b4c193dfdd4226b138a100c01208f1cd8b6c8c9ce",
+      "L2-6.bin": "00b9fb9c07201a4c4b60a46728bd73d3ccbe5b5dcc3289f8aa438dae4d363d51",
+      "L2-7.bin": "df785ee0029d467a30668c43a22c51864d1e4079fcf099523f06a0a403e37f10",
+      "L16-0.bin": "8914aaba546f551beef90125a55ef55a752b76a463e5de42cfd296c2a5c370fe",
+      "L16-1.bin": "9a13f3b30579a0ba35c11907df2d19e2595a323d952490fe6eb96881fa805eaa",
+      "L16-2.bin": "fbfc8fb6c566c7b8c136d6d92759a48ff02c4b187d9b2128e0525228e8feabb9",
+      "L16-3.bin": "3bb04dadf246a7f1a16c326950f1274241b0c2004048ea332a6b3f781232265a",
+      "L16-4.bin": "d6554904c16416c0c94d4f936c4fc96810d3617679c872445abd8be5c9d67efb",
+      "L16-5.bin": "abf55916c1e559ab64c084bccf704d6bad519fddfb3d020a171c10830b892f53",
+      "L16-6.bin": "8cbd2480988e76baaa3e13f849fac259f9993af871ed0e5c40b6c0c8c92e4926",
+      "L16-7.bin": "da77b0994caa3d68209246c1cdb0e49904481c9d73f90d2b89ac7821bdaba2a1",
+      "L256-0.bin": "32a5987af058f99f1e0ce6f9d91a5cdc272cf78e84e658943857ae6f4290b602",
+      "L256-1.bin": "4adf1bfebb99f54de67341113156b1df628870f19819c55e302cef9cdbaa4a5e",
+      "L256-2.bin": "fdb5aa14b39d4fb2024228f39ab773527152de98f4959f90e6f02ab1dc2d517c",
+      "L256-3.bin": "04c2de53a1e0bdbe6ff9d7faf5ef80f20522e497547303c5d1e56c3654162e52",
+      "L256-4.bin": "910f92cc02d4667f46b7579ec5ac27c44447e9a789ced20224898e3e97f10ced",
+      "L256-5.bin": "1e033edca42476e209d0e137ec09ef8e60d6e13bebf26c3d74b8a5706751e6d9",
+      "L256-6.bin": "cbbd7348498bff6a11af733df1beeb1efc184e756b0d9ce48e79373289d30ffe",
+      "L256-7.bin": "88325c5319d379977fe232cc5208945417683162ceeb45b5e3258c1d79229407"
+    },
+    "2": {
+      "ea.hpp": "140767ce904943ad962116cf1cc48d0897690393f301c33dbe25bb7a7c696b23",
+      "runner.cpp": "4a161528945bf7a755398a05ef8c925db429fd4d64a2ff518a3e8cd4da70efe8",
+      "host.sh": "d38cf3e1aedf36ede0de50b75d68f35fea9a2d94ce9c8c4cec8f1b0690508a40",
+      "L2-0.bin": "77bc83bd5878e3be114359dc0e5eaca145b3d4d142b5d5aa7c3f561b2f78583a",
+      "L2-1.bin": "86c03a7c0d6434629c9885d838931142ca4c7fcea886f81fe6e692c35e981e85",
+      "L2-2.bin": "1229a0e4cc04aa6f629cc9026b7af7675c8cad00c903e34221d764cdd266d4b9",
+      "L2-3.bin": "ae6b83e1e8dfa83756d65d32d6f8a0c57f4d98aae0bfff97660d56cebea7780e",
+      "L2-4.bin": "5ab92a4d4614a765b45920b48dbaaf1c0ea053fd28ad6b054b4d42aacf005fcf",
+      "L2-5.bin": "7da8465b23e27b41cb9b3261004826682e2766ed9bf4f94a6189bea233d4792d",
+      "L2-6.bin": "8cb006c12dd94a9a66e147d37c053d4c37f3c1f0fdec5b7490804ef982573cee",
+      "L2-7.bin": "ab0f1952003cb6402669ca0ae3789e463f44e998c2b2a19415ea25b8e53fe3fb",
+      "L16-0.bin": "9def843dbcf5bbf4b65a5d64ed0e469dc0da34f5161bb7c80aafa98f9853a7b6",
+      "L16-1.bin": "69d6f384e75f5cdd52603380b077563a0b9e933a26ee7bac4d32dc5d3fa5627c",
+      "L16-2.bin": "6a61512311eda09019930f82bfb042c0dc3b3aa84c981158e9562b0f8c112a0b",
+      "L16-3.bin": "e8be13baae8e39346b06873e590c4c58c0b03ead7808a37cf0f7e56b3e8d457c",
+      "L16-4.bin": "7de3e5686be52a81a57a668379ecbf5898d5a8ea8f17ab617b3172c0ceb04ca7",
+      "L16-5.bin": "8d804001ef51addf19be046de7ef8e9c664736360a67c875d200805e37d40ce8",
+      "L16-6.bin": "4eed94ec0c4050a60e7a5b38ace79dfc80ce4c4f365b24567dfec25d7635bfd4",
+      "L16-7.bin": "2b66dcdc4bcede94c91e34b850ca39b7e0baff5eb56f33dc46ed32c02f4e6369",
+      "L256-0.bin": "be5a7a2ec1394c6f30d55b8a47b6b0835439ebbcd6e040bfc3ed60e442854c6b",
+      "L256-1.bin": "8795e63d02786451729908bfb06067567da1ee2a3cd2806b665a49541ffef061",
+      "L256-2.bin": "d95bbdd33ff22082c5f6d64b81e4d93a5149d873fd4a9140907aa95cbba941f7",
+      "L256-3.bin": "cc9743269a0ec13d844a164e7642262f4ec6b3ffab9ee2ce3183873f67773ce4",
+      "L256-4.bin": "0bfeb880184033386aa33cd4acd4a3235f30d79264512ac0ecbc71cb28bd3141",
+      "L256-5.bin": "633f0e9e2146253531e6a70b7e9f2791c773994bb3e97845a2e8528c2a9e26a5",
+      "L256-6.bin": "43737aa5817ad5f320b9de9e69d475126ec9e7dd8d792ccf2c84f6e7a66920d7",
+      "L256-7.bin": "4125ead0b4bb24a442d997d94fcc8348acd275828d96caf0a68c17273c619a11"
+    }
+  },
+  "local_oracle_sha256": {
+    "oracle-1-L2-0.bin": "c824fc54efa0ec93f3b2e8cd60e9dcb393da3d51fc8e6f28209817fd2d56c8df",
+    "oracle-1-L2-1.bin": "ad4ffe9032ba31efc8a2c0e9d7ff7db6eebc25eae510428bb3363b6e5448d46d",
+    "oracle-1-L2-2.bin": "0d138be78f2f873f7b5022b4e49b790813bfec559e82649f974a3430dfc72d81",
+    "oracle-1-L2-3.bin": "d319d6f90b713062efa6d65f4ae1a6f64a520d0299d05db5e94e47d0befc0c8f",
+    "oracle-1-L2-4.bin": "6879428fb42653a5f8e77dc878ac60ca91450e5159b1ffb6fb21b0d07b47e162",
+    "oracle-1-L2-5.bin": "4e1acf40d81b1690ec105fa8415f58379d67e7444a99a99994c7bcfaa70fc675",
+    "oracle-1-L2-6.bin": "f599c160943cd8ea957192316444960934c409cbcd3642f14067e024a3576e9b",
+    "oracle-1-L2-7.bin": "ca99f44a118c2e667df786758a385b2a667540ecb5a8a4cf02b27845e3627d48",
+    "oracle-1-L16-0.bin": "6bfcad3bc0b45edf57bcc38da557a736866424380b614704cbcd7ba82cca21cb",
+    "oracle-1-L16-1.bin": "db396cf06ff2259b5a3e885ad271a43d376e774b6660169006925c67a910b00a",
+    "oracle-1-L16-2.bin": "0bbb4e58d326c350c0fc0f1fed4a0442e336bc3263211dc68c5e257149f94e2c",
+    "oracle-1-L16-3.bin": "6625570f56ffa843ba11ec2cb3fec367a5106b6e30152da0433c2efa42c87014",
+    "oracle-1-L16-4.bin": "25d7011a49cb41ffb418dd664e0ad3a21648ccf573425e517f2e99a622f18505",
+    "oracle-1-L16-5.bin": "bf2d7b71cc4401f1bd4cddb9661c0245bb5f75583407bff732ad1295f7ef3d11",
+    "oracle-1-L16-6.bin": "8eed06f0f0faffb5ff7ef8957ca48411e676cbf2ae2a5c4499fe1c08c7f22f89",
+    "oracle-1-L16-7.bin": "4a872f56266a90d9130e46257c177b01678ba7d328c266cd18208682dedb0256",
+    "oracle-1-L256-0.bin": "7bd229c56d8d9d5da6e358c5c9588ee54fc81d64f8b2050e0cd80f44d99f002b",
+    "oracle-1-L256-1.bin": "d702f64c6d3f3758606d6b82b99187d6cfef2c15228cfa90813093d35d89c1f3",
+    "oracle-1-L256-2.bin": "70719eff39365659becbf82577627705c9b0de0bb1ccc4b33038024c9c911af4",
+    "oracle-1-L256-3.bin": "295d5f43fc2c4fdf8296be1a7245ae85974cb494e47fae5f4a970da1325d897f",
+    "oracle-1-L256-4.bin": "258343b043df081002add1ef6d4e6706cebfe6975b7b9401cb41dc8ba902ffa1",
+    "oracle-1-L256-5.bin": "67e02a26bcaae8972df7b3328828eb135b0ff645022fa18199d7ad34da7a8d5a",
+    "oracle-1-L256-6.bin": "3b340af1e24e511bf77124eadecac9138eb19e86a713ecf54a45f1395c554cc7",
+    "oracle-1-L256-7.bin": "6923edf865e23e60bbfd06c455d7d7f0b3469e9896125a670eaf9e16cbe2f334",
+    "oracle-2-L2-0.bin": "027e352b0ac690af75203f2c2b07525ea102b1e5bd002359b98f3b6e4180aa4c",
+    "oracle-2-L2-1.bin": "7a207045702945e3bac46373d541eae7a501e37ca94c0d25c9e7e616137a5bf2",
+    "oracle-2-L2-2.bin": "54542dab86ccd9117e67a5f3acabff08b9d7c225faa97caa1705a328b1caf4e9",
+    "oracle-2-L2-3.bin": "ccc6a2528cca98bba63cdcd3a767b91860097d8a2f702d1ce9bfcc0eeb60d279",
+    "oracle-2-L2-4.bin": "a1dbe88260b660fa44b2e13fb2212958800a2ae4c0525a27b8b71ae348c43b2b",
+    "oracle-2-L2-5.bin": "2dfef4a5845ae0dadd873cc0b30d544f8d5eb0c4a266fd6f551caa7d114685d8",
+    "oracle-2-L2-6.bin": "7af895a0d7db3a251cbe81478abf3218406bd8ad754a9ae1ac2cff99cd56c21e",
+    "oracle-2-L2-7.bin": "97d25c386757e574891831456ce7556613b41c5e02c595b6d85936df9847603f",
+    "oracle-2-L16-0.bin": "ea1ed86498cf26fdf841d539800d33f74e1bd6bd3d9444a5e69e6fd5b06558a4",
+    "oracle-2-L16-1.bin": "ca9bc43af834bd42ec1513f76fcfe23955fb71d426145db808e04f0b7d2c9493",
+    "oracle-2-L16-2.bin": "7b0d05809807f3d1a6ab3abddec67a91176cbaae8b66013f9c82a4a5ff5ea56d",
+    "oracle-2-L16-3.bin": "4d28cac85456ced98acea82a343efb3b1aebd313d1eb75cf6621cbb23e6f0659",
+    "oracle-2-L16-4.bin": "735ab0ba96bfe41627019e501ae23057dde667ec9356c8537ac30e4dc52a7aa9",
+    "oracle-2-L16-5.bin": "7f00754e3ebec3ad7fdbbee0534c84dcb2df8726ec7931919ff14608206b3a67",
+    "oracle-2-L16-6.bin": "ecfce531271089bb8e3927f38590e96e4ed9c4769f24a6acddcc65a3a98210eb",
+    "oracle-2-L16-7.bin": "4aaaada2e026d709e5a14dfec7a7a3ea00c98446a978b289a9b69ccf44d9daa2",
+    "oracle-2-L256-0.bin": "a88676b5866aa823d0505fdd7b891dd891030e459c55d8c91c273537d8564331",
+    "oracle-2-L256-1.bin": "a965113ddb9597fa7b18f9699123f0c21af83d9f18672279c8d40e87f291520f",
+    "oracle-2-L256-2.bin": "93049fd8ededd2d45816dbf8b6850155ccec7107c595e9461c8d980d4f43ce61",
+    "oracle-2-L256-3.bin": "1d8cbbf8a549d21306805c8a833dca639d7242eb9b1221a6ffbedd3c3edd3724",
+    "oracle-2-L256-4.bin": "e0d63cf23f17a55d18710af45c4ef8e2be64486333ed46e378ed1fa7db0e24a8",
+    "oracle-2-L256-5.bin": "0b63062a89c685f80ba33bb3d5fc37878b3a128a76761abddea0c97743184492",
+    "oracle-2-L256-6.bin": "774224e41369df4c0ce9a682e12b03fe36f791ff02e0cb4b0fd0d010667643fc",
+    "oracle-2-L256-7.bin": "e067dfe2fd53875f8e9c67f3a7b45d22f06ba22e06c846b177257a1fb3fcbf2a"
+  },
+  "distinct_tables": {
+    "tables": 393216,
+    "distinct": 393216,
+    "min_distinct_per_stream": 8192,
+    "tables_in_more_than_one_stream": 0
+  }
+}

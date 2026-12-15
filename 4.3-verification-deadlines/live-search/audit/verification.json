@@ -1,0 +1,72 @@
+{
+  "streams": 64,
+  "runs": 128,
+  "endpoints": 256,
+  "counts": {
+    "logged_draws": 242288,
+    "logged_D": 3023,
+    "logged_W": 21193,
+    "logged_R": 215973,
+    "logged_N": 2099
+  },
+  "source_archive_sha256": {
+    "blind-lut.bin": "de752af896c82aafb346b8c7522026941c19872b1a52f57fecdc57dce7d80476",
+    "oracle.u8": "0386c40d223550f20a56fafd98716ec418173b25a2c48bf66f9adacc4b9504f6",
+    "refs.bin": "e710d2b0a8b254253fc03b96db3f2d8c5792867f24cd983aa60b001468f75004"
+  },
+  "distinct_candidate_masks": 216,
+  "archived_deep_witnesses": 192,
+  "finite_archive_classes": 27,
+  "positive_probability_per_raw_candidate": true,
+  "input_manifest_sha256": "77f65e706c304839fc93a7a3b8acf1bfaff2eb4ccd7dad2c567b0e11cb8452ec",
+  "script_sha256": "e42a65975ef6198a0167b9af09d14576af6cf896894f63aa59e8fd8df76b52e0",
+  "provenance": {
+    "1": {
+      "host": [
+        "server1",
+        "Linux 6.8.0-142-generic",
+        "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+        "12th Gen Intel(R) Core(TM) i7-12700"
+      ],
+      "sha256": {
+        "candidates.bin": "236e405d678902d782802896657abecfae81ec54559b2e59ba58f49257051d8b",
+        "references.bin": "d6949137c34441a763ea2c29511b3b1d04cca382221ebea6ad9789c214e2fe4e",
+        "odds.hpp": "7b726c43daf23c90d69c1a6cb2609feee03bd30272d398009234b6efe0bb0f12",
+        "polar_search.hpp": "77a9d176f217d4bc73b614330bb013711d83d59c65218de96ce698de2d2d6223",
+        "live.cpp": "259937d314d62017e7ef080fb6116718eaa1aa93af28d16fe518442687427399",
+        "host.sh": "a6a95cec3f54cc75c427163567b9505dbba11870ef603b5ef84c4d3bef5bbc1a",
+        "PROTOCOL.md": "a37f8d50896baf502ecb3a2f9b80091366b896f0c2e88da32b0fef41195991a0",
+        "streams.bin": "8b32f84b13c3f90d3f01ceeebb9b0b62fb8a1200156d869931b2f219258c971b",
+        "endpoints.csv": "c8e175fe0f36ac1af2c9f9f06c27710fb70f1d1fbf4da7a06a0e99f7b9f6cfbf",
+        "draws.csv.gz": "6843f799114a4cce0a51f23fb99ada8d29f6a6233f29e5ea2b04c6fccf94b565"
+      },
+      "metadata_sha256": "7cf17debbbb8e46f2fcde1efdf4fae60ad658fbbc31bde4b19c8baf68668d801"
+    },
+    "2": {
+      "host": [
+        "server2",
+        "Linux 7.0.0-38-generic",
+        "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+        "12th Gen Intel(R) Core(TM) i7-12700"
+      ],
+      "sha256": {
+        "candidates.bin": "236e405d678902d782802896657abecfae81ec54559b2e59ba58f49257051d8b",
+        "references.bin": "d6949137c34441a763ea2c29511b3b1d04cca382221ebea6ad9789c214e2fe4e",
+        "odds.hpp": "7b726c43daf23c90d69c1a6cb2609feee03bd30272d398009234b6efe0bb0f12",
+        "polar_search.hpp": "77a9d176f217d4bc73b614330bb013711d83d59c65218de96ce698de2d2d6223",
+        "live.cpp": "259937d314d62017e7ef080fb6116718eaa1aa93af28d16fe518442687427399",
+        "host.sh": "a6a95cec3f54cc75c427163567b9505dbba11870ef603b5ef84c4d3bef5bbc1a",
+        "PROTOCOL.md": "a37f8d50896baf502ecb3a2f9b80091366b896f0c2e88da32b0fef41195991a0",
+        "streams.bin": "b85275cadc603b20d1caf1fc68101d60133509bbdd5ef0aaed41a68c5a5f17e7",
+        "endpoints.csv": "2ee6c69956247e3d82e568cac6e6f0380c793e3416cad0683914d47d1f622b9d",
+        "draws.csv.gz": "d18c31b420c53251c23eae669a152e02fae157080fe5b08d0a809e7b031c3a0b"
+      },
+      "metadata_sha256": "58a5c0da5b4342f66863ddc56623593fcfb30bf96d68cc4696dbcf2bed798cf1"
+    }
+  },
+  "output_sha256": {
+    "endpoints.csv": "809a237f05999dbe2761c691fe9a8783770be13a46a29be94b5f5ec1d21d5a0f",
+    "summary.csv": "033a83c5ece32f87efb8f004438f56054bfa7ffc6136cb54c60afd6e539f570e",
+    "paired.csv": "baf977d03f7006b00d17b126865fb91ffa6b0042e8f4bf4228ba818d3002853c"
+  }
+}

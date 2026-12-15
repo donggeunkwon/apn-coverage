@@ -1,0 +1,30 @@
+{
+  "structural": {
+    "best_single": {
+      "ones": 26,
+      "unconstrained_first": 4621,
+      "grid16_first": 4624
+    },
+    "fixed3": {
+      "ones": 26,
+      "unconstrained_first": 4873,
+      "grid16_first": 4880
+    }
+  },
+  "complete_stream_sha256": "7583012fbdb23563c9d0a8a22de682bbbe4ae53855cfac50c3615a10623d1dac",
+  "row_bank_sha256": "592a6370f111223c755dbc5aeb396c495bf8ca7a823ed6e5441054ed5e027069",
+  "fresh_independent_seeds": 2048,
+  "checked_source_draws": 16777216,
+  "exact_previous_endpoints": 16,
+  "independent_wealth_values": 140,
+  "full_independent_inspections": 36864,
+  "full_independent_first_crossings": 72,
+  "original_file_hashes": {
+    "4.2-activation/mixtures/run.py": "21c39ab8afbf6ac056665f76b473d31151d356c4afdff1f194f4016de65cdd90",
+    "4.2-activation/mixtures/restart.cpp": "23a9e7ab056f594841b36364bb835990e197a93e456ba074fb1128dfee9a8887",
+    "4.2-activation/restarting-baseline/compare.cpp": "fe1f6c86a0d0e5d9fe649f09c11691d3603e27a353cd9ff8ba53845b165e36e5",
+    "4.2-activation/restarting-baseline/cross_check.py": "3601c06e4e2602666839dd2bb13259546f7266db89a56ea2f1c06d78de706226",
+    "4.2-activation/restarting-baseline/evaluate.py": "d3e8dcce6e4c439299ef3f67bfd94c3085a90e60359b6e9e2d72bfeaf5534800"
+  },
+  "summary_sha256": "a5f2be2dd436d1cb47fb8bd431b4304eb582424d6fc99181efc0b3b4a194a20d"
+}

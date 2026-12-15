@@ -1,0 +1,41 @@
+{
+  "horizon": 3744,
+  "selected": 216,
+  "old_candidate_digest_overlap": 0,
+  "reference_overlap": 0,
+  "bank_hashes": {
+    "blind-lut.bin": "de752af896c82aafb346b8c7522026941c19872b1a52f57fecdc57dce7d80476",
+    "oracle.u8": "0386c40d223550f20a56fafd98716ec418173b25a2c48bf66f9adacc4b9504f6",
+    "refs.bin": "e710d2b0a8b254253fc03b96db3f2d8c5792867f24cd983aa60b001468f75004"
+  },
+  "blind_input_hashes": {
+    "classify.cpp": "c8a1a1dfd932bfdede175b1cc4c6b1b76092afea6e4229a61d46031e850ddfe8",
+    "polar_search.hpp": "f3225ee80c0bcb203bd9a9efca209740f885b1c0925cec12c0f7156e067f28cf",
+    "odds.hpp": "7b726c43daf23c90d69c1a6cb2609feee03bd30272d398009234b6efe0bb0f12",
+    "candidates.bin": "236e405d678902d782802896657abecfae81ec54559b2e59ba58f49257051d8b",
+    "references.bin": "d6949137c34441a763ea2c29511b3b1d04cca382221ebea6ad9789c214e2fe4e"
+  },
+  "verified_masks": 432,
+  "equations_verified": 86528,
+  "census_worker_combined_process_cpu_s": 3.015625,
+  "census_workers_wall_s": 1.0310046998783946,
+  "cpu_scope": "Four single-threaded native child processes including startup, indexing and CSV, both caps; excludes compilation and scoring.",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "compiler": "g++ (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r1) 16.1.0",
+  "totals": {
+    "16384": {
+      "W": 146,
+      "U": 46,
+      "N": 24
+    },
+    "262144": {
+      "W": 192,
+      "N": 24
+    }
+  },
+  "digests": {
+    "proofs.csv": "a2f184b151de9f5048e719bd687497d8cfeb9a01a350b6dc2e30924d2b87d657",
+    "candidates.csv": "621dce1506aa8225c7a69698fe2dce018755337b8fe95da30e73059796bf7951",
+    "PROTOCOL.md": "0c6d3cbf31f71c0b3ca7feaab33fcc8adfe83e36280497940c6300cc8ee46f14"
+  }
+}

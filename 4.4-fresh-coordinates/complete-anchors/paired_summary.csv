@@ -1,0 +1,7 @@
+arm,limit_s,pairs,fixed27_correct,dynamic_correct,both_correct,fixed27_only,dynamic_only,neither,mcnemar_exact_p,both_declared,mean_draw_diff,median_draw_diff,mean_cpu_diff_ms,median_cpu_diff_ms,fixed27_fewer_draws,dynamic_fewer_draws,equal_draws,same_score_sequences
+mask,1.5,16,16,16,16,0,0,0,1.0,16,0,0.0,0.059,0.09,0,0,16,16
+mask,45.0,16,16,16,16,0,0,0,1.0,16,0,0.0,0.059,0.09,0,0,16,16
+rotation,1.5,16,16,16,16,0,0,0,1.0,16,0,0.0,-0.034,0.239,0,0,16,16
+rotation,45.0,16,16,16,16,0,0,0,1.0,16,0,0.0,-0.034,0.239,0,0,16,16
+full,1.5,16,0,0,0,0,0,16,1.0,0,,,,,0,0,0,4
+full,45.0,16,14,16,14,0,2,0,0.5,14,-611.43,-376.0,-3387.903,-2021.49,9,0,5,4

@@ -1,0 +1,37 @@
+{
+  "written": "2026-12-15",
+  "inputs": {
+    "data/qam/rare/oracle.u8": "592a6370f111223c755dbc5aeb396c495bf8ca7a823ed6e5441054ed5e027069",
+    "data/qam/rare-manifest.json": "93acd244347c95c9a8ac44dce1bb7f4c2dc057880716c4fab37422cb7275c812",
+    "4.2-activation/mixtures/run.py": "21c39ab8afbf6ac056665f76b473d31151d356c4afdff1f194f4016de65cdd90",
+    "4.2-activation/mixtures/restart.cpp": "23a9e7ab056f594841b36364bb835990e197a93e456ba074fb1128dfee9a8887",
+    "4.2-activation/mixtures/campaigns.csv.gz": "4bd00e92278869960100b3bb044342a2a88e484aa5154a2b441f501733796a61",
+    "4.2-activation/mixtures/summary.csv": "31f946d39de6ea3436476cc8c46bfb69392289d4b52b8a5e0c09442cb6947cbc",
+    "4.2-activation/mixtures/paired.csv": "c25acc7592f226196ae509a298f98c79c403b26328aa5bcb525ceb78f9687033",
+    "4.2-activation/mixtures/verification.json": "63dfbee636cfb268d0764431f61d7aa0bf08f19c9efbd33aafdd1ea153a3666d",
+    "4.2-activation/long-horizon/run.py": "b95c1b986ee54725c5cdf8b45e0b71a6c753e49726cecf72391acfa850255a95",
+    "4.2-activation/long-horizon/campaigns.csv.gz": "eeea6ee848f5113571aafcd8a28fd0cca09d672918c01463acf5f43602bdf7fb",
+    "4.2-activation/long-horizon/summary.csv": "a5f2be2dd436d1cb47fb8bd431b4304eb582424d6fc99181efc0b3b4a194a20d",
+    "4.2-activation/long-horizon/paired.csv": "744dbf622fa2ad5c42a385b9f3f561a7df250c873930ed47814b70baf02f87fd",
+    "4.2-activation/long-horizon/verification.json": "901cf91ba8c03ea6ad88cabf2848225b25100fd36febb31c38daa34c01b3af65",
+    "4.2-activation/restarting-baseline/evaluate.py": "d3e8dcce6e4c439299ef3f67bfd94c3085a90e60359b6e9e2d72bfeaf5534800",
+    "4.2-activation/restarting-baseline/cross_check.py": "3601c06e4e2602666839dd2bb13259546f7266db89a56ea2f1c06d78de706226",
+    "4.2-activation/restarting-baseline/compare.cpp": "fe1f6c86a0d0e5d9fe649f09c11691d3603e27a353cd9ff8ba53845b165e36e5"
+  },
+  "stream_digests_checked_before_freeze": {
+    "A_first_3744_factorial_batches_of_128": "01712478e435d81bbf1a9d091e2db93e187e31d48f33a3aa5edb1c517cace8ab",
+    "B_8192_table3_batches_of_64": "7583012fbdb23563c9d0a8a22de682bbbe4ae53855cfac50c3615a10623d1dac"
+  },
+  "masters": {
+    "A": 120313703,
+    "B": 121303751,
+    "S": 121313773,
+    "calibration_debug_only": 121313779
+  },
+  "environment": {
+    "python": "3.14.3",
+    "numpy": "2.4.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "gxx": "g++ (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r1) 16.1.0"
+  }
+}

@@ -1,0 +1,13 @@
+host,trial,arm,policy,limit_ns,draws,actual_ns,reason
+2,2,rotation,fixed27,1500000000,832,9960135,crossing
+2,2,rotation,fixed27,45000000000,832,9960135,crossing
+2,2,rotation,dynamic,1500000000,832,9686747,crossing
+2,2,rotation,dynamic,45000000000,832,9686747,crossing
+2,2,full,fixed27,1500000000,239,1513386713,cpu
+2,2,full,fixed27,45000000000,832,4649119462,crossing
+2,2,full,dynamic,1500000000,272,1507284191,cpu
+2,2,full,dynamic,45000000000,1808,9687364890,crossing
+2,2,mask,fixed27,1500000000,832,4776396,crossing
+2,2,mask,fixed27,45000000000,832,4776396,crossing
+2,2,mask,dynamic,1500000000,832,4705911,crossing
+2,2,mask,dynamic,45000000000,832,4705911,crossing

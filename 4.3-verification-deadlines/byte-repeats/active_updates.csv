@@ -1,0 +1,7 @@
+ms,group,campaigns,draws,active_updates,active_byte_zero,active_ea_zero,active_one,campaigns_with_active_ea_zero
+8,all,64,124192,77518,75852,1459,207,64
+8,crossing,24,42272,26748,26132,576,40,24
+8,abstain,40,81920,50770,49720,883,167,40
+32,all,64,118096,82960,80239,2526,195,64
+32,crossing,41,70992,49704,48036,1581,87,41
+32,abstain,23,47104,33256,32203,945,108,23

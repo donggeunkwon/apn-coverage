@@ -1,0 +1,87 @@
+{
+  "input_manifest_sha256": "b6210e04ff627302aa3cea6e6fd61e48cff33ea272d474ab220b29c5e5896e42",
+  "code_sha256": {
+    "sensitivity.py": "5c0b8b84896a23afe4c25338a3c60c657e26acb570543120ee4d935f8239daa6",
+    "restart_grid.cpp": "6080727c5426be2d8656ac28a817bcc1207f0e02767117b1c5e3c8aad633cb22"
+  },
+  "original_code_sha256": {
+    "factorial/run.py": "21c39ab8afbf6ac056665f76b473d31151d356c4afdff1f194f4016de65cdd90",
+    "table3/run.py": "b95c1b986ee54725c5cdf8b45e0b71a6c753e49726cecf72391acfa850255a95"
+  },
+  "numpy": "2.4.4",
+  "python": "3.14.3",
+  "R2_long_horizon": {
+    "per_trial_equal": true,
+    "summary_equal": true,
+    "paired_equal": true,
+    "all_8192": [
+      1431,
+      1484,
+      2047
+    ],
+    "warm256_2048": [
+      1050,
+      1011,
+      999
+    ],
+    "quiet64_2048": [
+      783,
+      706,
+      715
+    ],
+    "quiet64_8192": [
+      2045,
+      2044,
+      2045
+    ],
+    "all_8192_fixed3_minus_restart100_pp": [
+      -30.078125,
+      -32.080078125,
+      -28.125
+    ]
+  },
+  "R1_table3": {
+    "per_trial_equal": true,
+    "summary_equal": true,
+    "paired_equal": true,
+    "table3_all": [
+      0,
+      0,
+      370
+    ],
+    "table3_quiet64": [
+      798,
+      702,
+      727
+    ],
+    "fixed3_minus_restart100_quiet64_pp": [
+      3.466796875,
+      2.5390625,
+      4.443359375
+    ]
+  },
+  "reproduction_gate_passed": true,
+  "stream_digests": {
+    "A": "01712478e435d81bbf1a9d091e2db93e187e31d48f33a3aa5edb1c517cace8ab",
+    "B": "7583012fbdb23563c9d0a8a22de682bbbe4ae53855cfac50c3615a10623d1dac"
+  },
+  "full_stream_sha256": {
+    "A": "8c500958cd1281b2785199fe94638508695ea50e78c16b1eae17265be332069e",
+    "B": "7583012fbdb23563c9d0a8a22de682bbbe4ae53855cfac50c3615a10623d1dac",
+    "S": "f8b33d0bd19dc76ee5bdc501895dbfe2277899fb5c1ebd9ff1bc4f0c369e9041"
+  },
+  "identity_g_ge_32_warmup_0_equals_32": {
+    "A": true,
+    "B": true,
+    "S": true
+  },
+  "output_sha256": {
+    "sensitivity.csv": "d24f308280ad453928367fc6b423104d8e151b9a571ec775f30aa4830498c2d1",
+    "strata.csv": "0a98288dbd8f8200560c097408ced772111a27546b11af6a9526dafeba3245ba",
+    "mechanism.csv": "05a959ec35784365effebf2c4b5d17947fde13382a803ee3043be0319f116833",
+    "campaigns.csv.gz": "ed2ad67912e8a1cbbf0de42b21a3141d4c7f96b5469c5358c73967c780795123",
+    "streams.csv.gz": "edd80bc9358276d2bc48996971e11c6892bc5274a2895e23c23f611bfc774f61"
+  },
+  "cells": 1980,
+  "false_declarations_all_cells": 60
+}

@@ -1,0 +1,11 @@
+{
+  "source_sha256": "462dbdaa7737bdc9d47c3d2ddffa83d687e353e189bb7ae7d1df00273904065f",
+  "individual_active_draw_boundaries": 3745,
+  "final_max_ones": 17,
+  "files": {
+    "campaigns.csv": "efea6f5068d6341c58c1451c81ced0a37e7d1442ef56f4d503e80797e43ee24f",
+    "paths.csv": "1d4e7ef7c72b88c8552fe49d46d9fa2d1639162f55790a3cc993486567982da5",
+    "boundary.txt": "60842b555978e917d09949c76c4b1a6bc5f310ed7fdc64b86e4435958e462c58",
+    "records.txt": "6f63a1d18ea46634166aaa231617926d4567870a71b1e952edec210f892f31d2"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "original3": {
+    "exact_boundaries_checked": 1250,
+    "smallest_direct_wealth_margin_from_200": 0.005363286789020094,
+    "independently_verified_first_crossing_states": 136,
+    "all_zero_first_crossing_draw": 624,
+    "last_crossing_boundary_by_horizon": {
+      "3744": 17,
+      "20000": 135
+    }
+  },
+  "extended5": {
+    "exact_boundaries_checked": 1250,
+    "smallest_direct_wealth_margin_from_200": 0.014462847872010798,
+    "independently_verified_first_crossing_states": 151,
+    "all_zero_first_crossing_draw": 672,
+    "last_crossing_boundary_by_horizon": {
+      "3744": 17,
+      "20000": 150
+    }
+  },
+  "near2": {
+    "exact_boundaries_checked": 1250,
+    "smallest_direct_wealth_margin_from_200": 0.047979210505531,
+    "independently_verified_first_crossing_states": 154,
+    "all_zero_first_crossing_draw": 2368,
+    "last_crossing_boundary_by_horizon": {
+      "3744": 11,
+      "20000": 153
+    }
+  },
+  "original_comparison": {
+    "reproduced_figure_points": 9,
+    "largest_error_in_rounded_figure_percentage_points": "4.8718481047852189E-11",
+    "identical_45_digit_probability_and_mean_pairs": 11
+  },
+  "sha256": {
+    "control-points.csv": "a15ce4d7f7f6957db0ad2379f8a09452a3f14ed462081a6532ad25a48e7e5a43",
+    "control_grid.csv": "e05f58b195419ef1bd21a662c7add79168eea22577d9219209790a98ce5e8179"
+  }
+}

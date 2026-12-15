@@ -1,0 +1,9 @@
+comparison,within,limit_s,first,second,both_declared,first_earlier,second_earlier,same_draw,draws_diff_mean,draws_diff_median,cpu_ms_diff_mean,cpu_ms_diff_median
+S_vs_M,gen,1.5,S,M,16,0,0,16,0,0.0,-0.657,0.079
+S_vs_M,fresh,1.5,S,M,16,0,0,16,0,0.0,0.867,-0.015
+gen_vs_fresh,S,1.5,gen,fresh,16,0,0,16,0,0.0,-125.28,-121.863
+gen_vs_fresh,M,1.5,gen,fresh,16,0,0,16,0,0.0,-123.756,-119.679
+S_vs_M,gen,45.0,S,M,16,0,0,16,0,0.0,-0.657,0.079
+S_vs_M,fresh,45.0,S,M,16,0,0,16,0,0.0,0.867,-0.015
+gen_vs_fresh,S,45.0,gen,fresh,16,0,0,16,0,0.0,-125.28,-121.863
+gen_vs_fresh,M,45.0,gen,fresh,16,0,0,16,0,0.0,-123.756,-119.679

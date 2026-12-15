@@ -1,0 +1,82 @@
+{
+  "population": {
+    "blind-lut.bin": "49d4d49b0c324ee285d53db2fe9ee1dbc85f74fdba115e8880fcbfd8da17d54a",
+    "oracle.u8": "592a6370f111223c755dbc5aeb396c495bf8ca7a823ed6e5441054ed5e027069",
+    "refs.bin": "e710d2b0a8b254253fc03b96db3f2d8c5792867f24cd983aa60b001468f75004"
+  },
+  "archived_members": {
+    "server1": {
+      "completion-768/endpoints.csv": "b8a4a39ed101f524e79837c150e0d50be3a1b648c546b62f925b03543de3acb3",
+      "completion-768/traces.bin": "cbbead6bec0d4b440937fecfb270e6538c8b3f68652388c1a8a33d76ec5103b4",
+      "completion-768/setup.csv": "548d7060d162423da24a015f6f7ed48eff0127d2328061ada1d9cfc7e0f03ae1"
+    },
+    "server2": {
+      "completion-768/endpoints.csv": "f9f639a9ba5d834994aefc83103069f9ab5003e1107de38403c99a00b6f0b987",
+      "completion-768/traces.bin": "b104942a4a9bea3f27e9f048f0ca57cf3ed9f05aa1046e1d85d0dbe1a7e94588",
+      "completion-768/setup.csv": "8c99f72ac2aa10a3ec15a363f423fa8e6c4447a67fd784fe86fd3b21115fee23"
+    }
+  },
+  "archives": {
+    "server1": "934f62d26e12568cd79d561b19687644d9769de2eb5bdb667d8df6c79500560a",
+    "server2": "f68b0e9681d9b3b73f4bcf10eaf5b6f282a37522813ecc2dc5217061c2566d46"
+  },
+  "checks": {
+    "server1": {
+      "raw_pending": 3768,
+      "raw_pending_true_new": 16,
+      "paired_prefix_records": 837392,
+      "records": 2068435
+    },
+    "server2": {
+      "raw_pending": 3670,
+      "raw_pending_true_new": 27,
+      "paired_prefix_records": 833481,
+      "records": 2068037
+    }
+  },
+  "output_sha256": {
+    "campaigns.csv.gz": "14ad2ac1d75379395e7ad12f024d64164762f12d5f1f414ce2d37da38c8ba00f",
+    "stop_counts.csv": "c7da5e7e2eec4a5b417141ee37f656a4f7f3d5b1278361b090f5456c8a060a6f",
+    "mass_counts.csv": "5f771daf58074857c48c2ff5fb5ec4ccd66c3ecefd9f7ac174ffdbe30a8d8038",
+    "gate_counts.csv": "29cf5fa28118cbecef2c190d5e8ab38620a70aa7fa6d972bcb55f6950c75d626",
+    "gate_off_transitions.csv": "c4d36b83b8e986be6359258cae4a2bc83e74331e22d821dcc75837ad5a875d51",
+    "policy_pairs.csv": "1a698e669b228c739bffcf332e1ba3a552aea81d3f85ced90b6dd093b686d7af"
+  },
+  "raw_endpoint_rows_checked": 18432,
+  "closure_enabled_rows": 9216,
+  "false_events": [
+    {
+      "host": "server2",
+      "trial": 700,
+      "seed": 13397152433868810524,
+      "policy": "Resolve",
+      "cap_ns": 123700224,
+      "draws": 816,
+      "cpu_ns": 63039024,
+      "unseen_ids": [
+        0,
+        4
+      ],
+      "unseen_counts": [
+        34,
+        2064
+      ],
+      "preceding": [
+        800,
+        61790086,
+        197.43438108368017
+      ],
+      "crossing": [
+        816,
+        63039024,
+        229.66137606942743
+      ]
+    }
+  ],
+  "source_sha256": {
+    "4.1-remaining-mass/table3-replay/replay.py": "ed8c205906ab13f1a34990f5e1b8e26900ff5add6f38ee777616295531aac90d",
+    "data/qam/weak-buckets.json": "7f847458eef2b71604cd1aca665973f025b38395b99635afceadddf29b589d63",
+    "data/qam/rare-manifest.json": "93acd244347c95c9a8ac44dce1bb7f4c2dc057880716c4fab37422cb7275c812",
+    "4.1-remaining-mass/campaigns/campaign_scores.csv.gz": "3eb9ec83447ec57bec8d7d9bd6dbf365a682dd2d10347f52bb92858d64ce3b50"
+  }
+}

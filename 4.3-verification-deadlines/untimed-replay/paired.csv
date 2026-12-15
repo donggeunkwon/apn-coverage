@@ -1,0 +1,13 @@
+law,gate,budget,pairs,low_only,deep_only,both_correct,neither_correct,deep_minus_low_correct
+natural,off,1024,2048,0,0,0,2048,0.0
+natural,off,2048,2048,0,0,0,2048,0.0
+natural,off,3744,2048,0,0,0,2048,0.0
+natural,quiet64,1024,2048,0,0,0,2048,0.0
+natural,quiet64,2048,2048,73,111,79,1785,0.0185546875
+natural,quiet64,3744,2048,1,3,2044,0,0.0009765625
+rare,off,1024,2048,0,0,0,2048,0.0
+rare,off,2048,2048,0,0,0,2048,0.0
+rare,off,3744,2048,0,8,0,2040,0.00390625
+rare,quiet64,1024,2048,0,22,1,2025,0.0107421875
+rare,quiet64,2048,2048,139,535,684,690,0.193359375
+rare,quiet64,3744,2048,0,0,2048,0,0.0

@@ -1,0 +1,8 @@
+file,key,column,mine,theirs
+graded_endpoints.csv,192 rows,25 shared columns,4800 values compared,0 mismatches
+summary.csv,12 rows,29 shared columns,348 values compared,0 mismatches
+paired.csv,96 rows,11 shared columns,1056 values compared,0 mismatches
+paired_summary.csv,6 rows,17 shared columns,102 values compared,0 mismatches
+replication.csv,96 rows,14 shared columns,1344 values compared,0 mismatches
+timeout_audit.csv,839 rows,6 shared columns,5034 values compared,0 mismatches
+attempts_audit.csv,4035 rows (expected 4035),ledger identity of host/trial/t/cls/action/work,"4035 rows consistent, set complete: True",local outcomes {'G': 4035}; timed-out draws need 32189-56132 attempts (C++ counts not recomputed)

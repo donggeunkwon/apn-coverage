@@ -1,0 +1,55 @@
+{
+  "experiment": "q09-coverage/r3-review-20261213/trim-generator",
+  "frozen_at": "2026-12-13T21:11:57+09:00",
+  "state_at_freeze": "V1 (7->6) run and scored; the 8->7 enumeration not yet run",
+  "protocol_sha256": "4d3a9a057c1a06b8b997fc62dfd2358a8908b771b1ef522dff7d7c3a79c1872d",
+  "code_sha256": {
+    "trim.cpp": "904935fd82544c896c82ff8ed3ba1770059329db668e6601748f20f848b0fc94",
+    "run.py": "a1a4a5492850ba5577ad1767ae793c04c12bf0c6b694078f52beb53395ae8375",
+    "score.py": "44554a30148d2b05e407079d60487145237db0a59e4e1a1085de288369ae2139",
+    "manifest.py": "c0348b4e5c97c340418d18bb9f36e41ef07b23a9b3f63a117ef837b2eb71ccdc"
+  },
+  "read_only_sources_sha256": {
+    "data/qam/bank/refs.bin": "e710d2b0a8b254253fc03b96db3f2d8c5792867f24cd983aa60b001468f75004",
+    "data/qapn/QAPN-6-6": "74fba5a5b95d16a21bbafe262041a10ba0bec5c0e4120413315d3741fae478fe",
+    "data/qapn/QAPN-7-7": "d829626bacfe76b8de55d41cec43edd1708e9984ece3f750692fd69623e0e0a0",
+    "4.6-other-class-laws/trim-classes/classes.csv": "3aa4404459a42570b82c5497e986442945ccbc7334c4ef94d4fba7637b4250e6",
+    "4.6-other-class-laws/trim-classes/parents.csv": "a939938a74e1ea91c585195f14bedf0bf4cbef87054d7204b7da51ab9e2d2e9b",
+    "4.6-other-class-laws/trim-classes/run.py": "62d6eccee342afa18c7593ecd4562ff158656a7888103182154284fe73bde263",
+    "4.5-spectral-collision/nbit/ea.hpp": "140767ce904943ad962116cf1cc48d0897690393f301c33dbe25bb7a7c696b23",
+    "4.5-spectral-collision/nbit/present.py": "691f9e797aee94be014d1027f787a30021bef51b1aead6af181b2a96b98ee427"
+  },
+  "derived_inputs_sha256": {
+    "4.6-other-class-laws/trim-generator/output/inputs/catalog6.bin": "fe8f7d1261731664b0ad14853971ac044d078159ccb573cf4d4a5eed3a47aea9",
+    "4.6-other-class-laws/trim-generator/output/inputs/catalog7.bin": "f9356f92f5f4f5e9b6ce98827f34b4566951c1ea6e5927c7671f8db7250e1052"
+  },
+  "build": {
+    "compiler": "g++.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r1) 16.1.0",
+    "flags": [
+      "-std=c++20",
+      "-O3",
+      "-DNDEBUG",
+      "-static",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror"
+    ],
+    "exe_sha256": "23c8c1ac2f712a08fe65c4b7fa54e68fd4392d490f5a9ed7b594d911d803c011",
+    "trim_cpp_sha256": "904935fd82544c896c82ff8ed3ba1770059329db668e6601748f20f848b0fc94",
+    "ea_hpp_sha256": "140767ce904943ad962116cf1cc48d0897690393f301c33dbe25bb7a7c696b23"
+  },
+  "v1_raw_sha256": {
+    "accepted.bin": "83ae8829dc4e0e4310088396e9404f53c06983399255551b0b4368fa2a30be6e",
+    "classify.csv": "3cd00288d447a36d96df068cbd363b493cda783b05ea1e8dd787848cfa8c88a6",
+    "stats.csv": "9867418045316cc427ce9e46bd538024a1c759e92140e9ec911d2d58a87cfa1e",
+    "tables.bin": "c36cecdce41d88a1e8f890e68a5a48082e221ee241d9a1d635de88efc359a338"
+  },
+  "v1_outputs_sha256": {
+    "trim76/law.csv": "92cb72bbee5d78338550de3b73d3111d92117b2b3855ad3ecfcecf82af21ee3b",
+    "trim76/parents.csv": "d781de5be0b98d14cf23d37a83b3f1755292529f0c83b1da4dfe5c199e9ba12f",
+    "trim76/proposals.csv.gz": "0a2ba2c2aa179cf243d38ee9c98babe7ab22ebee3e3c0ba314cee16caee3e3c0",
+    "trim76/summary.json": "9879c60a3602e69cabda3dda80e7a16da69e35adfe35d5dca836757a0ba8cb71"
+  },
+  "notes": "The archive weights of data/qam/rare-manifest.json are not used: the parent is uniform over the 27 base tables."
+}

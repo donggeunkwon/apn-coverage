@@ -1,0 +1,39 @@
+{
+  "horizon": 2048,
+  "maximum_updates": 1984,
+  "missing_reference_classes": [
+    0,
+    9,
+    18
+  ],
+  "missing_reference_rows": 17013,
+  "missing_reference_fraction": 0.08734918108538275,
+  "collision_upper": 4.334691107573882e-19,
+  "generic_score_floor": 0.021368793962109153,
+  "actual_score_floor": 0.08734918108538275,
+  "moment_bounds": {
+    "order2": 2.5e-05,
+    "order9": 1.953125e-21
+  },
+  "all_looks_default_grid": [
+    {
+      "score_floor": 0.021368,
+      "upper_crossing_probability": "0.000001745067013019385535176859402"
+    },
+    {
+      "score_floor": 0.087349,
+      "upper_crossing_probability": "4.237470359907833251719524990E-25"
+    }
+  ],
+  "critical_score_rate": 0.007215557786697091,
+  "missed_repeat_threshold": 0.007042222239929918,
+  "productive_phase": {
+    "q": 0.002,
+    "x": 0.005,
+    "active_draws": 6000,
+    "log_evidence_lower": 9.28121494204541,
+    "min_active": 4136,
+    "capital_threshold": 6.396929655216146,
+    "failure_bound_given_opportunity_term": 7.367822819659272e-05
+  }
+}

@@ -1,0 +1,5 @@
+condition,policy,position,outcome,comparisons,attempts_median,attempts_p90,attempts_max,cpu_ms_median,cpu_ms_p90,cpu_ms_max
+gen,S,first,G,13380,1452.5,3652.1000000000004,11263,0.2442,0.5532,1.0634
+gen,M,first,G,13380,1452.5,3652.1000000000004,11263,0.2455,0.5551,1.0432
+fresh,S,first,G,20372,1446.0,3682.0,10374,0.2436,0.5559,1.0391
+fresh,M,first,G,20372,1446.0,3682.0,10374,0.2426,0.5543,1.147

@@ -1,0 +1,59 @@
+{
+  "generator": "v1",
+  "build": {
+    "compiler": "g++.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r1) 16.1.0",
+    "flags": [
+      "-std=c++20",
+      "-O3",
+      "-DNDEBUG",
+      "-static",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror"
+    ],
+    "exe_sha256": "23c8c1ac2f712a08fe65c4b7fa54e68fd4392d490f5a9ed7b594d911d803c011",
+    "trim_cpp_sha256": "904935fd82544c896c82ff8ed3ba1770059329db668e6601748f20f848b0fc94",
+    "ea_hpp_sha256": "140767ce904943ad962116cf1cc48d0897690393f301c33dbe25bb7a7c696b23"
+  },
+  "inputs_sha256": {
+    "catalog6.bin": "fe8f7d1261731664b0ad14853971ac044d078159ccb573cf4d4a5eed3a47aea9",
+    "catalog7.bin": "f9356f92f5f4f5e9b6ce98827f34b4566951c1ea6e5927c7671f8db7250e1052"
+  },
+  "parents_file": "4.6-other-class-laws/trim-generator/output/inputs/catalog7.bin",
+  "parents_sha256": "f9356f92f5f4f5e9b6ce98827f34b4566951c1ea6e5927c7671f8db7250e1052",
+  "enum": {
+    "cmd": [
+      "4.6-other-class-laws/trim-generator/output/build-win/trim.exe",
+      "enum",
+      "7",
+      "4.6-other-class-laws/trim-generator/output/inputs/catalog7.bin",
+      "4.6-other-class-laws/trim-generator/output/v1/accepted.bin",
+      "4.6-other-class-laws/trim-generator/output/v1/stats.csv"
+    ],
+    "stdout": "M=7 parents=488 proposals=7870952 accepted=1453 disagreements=0 wall_s=1.32454\n",
+    "wall_s": 1.422
+  },
+  "accepted": 1453,
+  "distinct_tables": 1451,
+  "classify": {
+    "cmd": [
+      "4.6-other-class-laws/trim-generator/output/build-win/trim.exe",
+      "classify",
+      "6",
+      "4.6-other-class-laws/trim-generator/output/v1/tables.bin",
+      "4.6-other-class-laws/trim-generator/output/inputs/catalog6.bin",
+      "1073741824",
+      "16",
+      "4.6-other-class-laws/trim-generator/output/v1/classify.csv"
+    ],
+    "stdout": "N=6 tables=1451 witnesses=1451 problems=0 wall_s=0.072693\n",
+    "wall_s": 0.092
+  },
+  "sha256": {
+    "accepted.bin": "83ae8829dc4e0e4310088396e9404f53c06983399255551b0b4368fa2a30be6e",
+    "classify.csv": "3cd00288d447a36d96df068cbd363b493cda783b05ea1e8dd787848cfa8c88a6",
+    "stats.csv": "9867418045316cc427ce9e46bd538024a1c759e92140e9ec911d2d58a87cfa1e",
+    "tables.bin": "c36cecdce41d88a1e8f890e68a5a48082e221ee241d9a1d635de88efc359a338"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "frozen_at": "2026-12-15T14:14:31+09:00",
+  "files": {
+    "4.6-other-class-laws/class-law-simulation/sim.py": "90d9ac1677f90e3695c57cba9c818b13bb83ad0148907b244c2cbaffed3b1b26",
+    "4.6-other-class-laws/class-law-simulation/run.py": "e155923648bb50bf58c2481c9e31f70e3fc5d1959cf2c5e608aefc800bcc01a8",
+    "4.6-other-class-laws/class-law-simulation/exact.py": "7e0ed67c9f5ae2c2294b4cf14736be965053776acc0735b2182c0d47aa044caf",
+    "4.6-other-class-laws/class-law-simulation/validate.py": "fe677c7805a693f5ab525cc720eb8525ce3bf2c87d7650b44ac5b0e6098292a2",
+    "4.6-other-class-laws/class-law-simulation/score.py": "5004eb3d2673dd4b43a214e3edd1f19d8e0ecd922a769725315780874f600ed2",
+    "4.6-other-class-laws/class-law-simulation/freeze.py": "fdc22fad4ce3c40b619a586f9e21f3de4283dd3292a4272507db90fb6d7c6056",
+    "4.6-other-class-laws/class-law-simulation/validation.csv": "6a32b01c934cdd58acd4c2af0fdf5e64bcf98f6ed5a190d4efd023dc73d3ede4",
+    "data/qam/rare-manifest.json": "93acd244347c95c9a8ac44dce1bb7f4c2dc057880716c4fab37422cb7275c812",
+    "4.6-other-class-laws/trim-classes/classes.csv": "3aa4404459a42570b82c5497e986442945ccbc7334c4ef94d4fba7637b4250e6"
+  },
+  "seeds": {
+    "root": 20261213,
+    "endpoint_domain": 1,
+    "calibration_domain": 9,
+    "layout": "SeedSequence([root, domain, law, chunk, component]); components race, gaps, unresolved, marks"
+  },
+  "campaigns_per_law": 100000,
+  "chunk": 20000,
+  "laws": 39,
+  "score_models": [
+    "exact",
+    "rho0.1",
+    "rho0.389",
+    "rho0.7",
+    "rho1"
+  ],
+  "rho_percent": [
+    0.0,
+    0.1,
+    0.389,
+    0.7,
+    1.0
+  ],
+  "horizons": [
+    2048,
+    8192
+  ],
+  "environment": {
+    "python": "3.14.3",
+    "numpy": "2.4.4",
+    "platform": "Windows-11-10.0.26300-SP0"
+  }
+}

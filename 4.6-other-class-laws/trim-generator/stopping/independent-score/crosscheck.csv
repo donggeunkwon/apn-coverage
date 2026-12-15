@@ -1,0 +1,8 @@
+file,rows,values_compared,mismatches,examples
+../graded_endpoints.csv,128,4224,0,
+../ideal_label_control.csv,48,336,0,
+../summary.csv,11,384,0,
+../paired.csv,16,128,0,
+../declaration_pairs.csv,8,80,0,
+../comparison_costs.csv,4,28,0,
+../draw_cpu.csv,14,70,0,
